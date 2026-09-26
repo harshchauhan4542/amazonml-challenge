@@ -1,0 +1,108 @@
+[    0.9s] building v2 index for India (4717565 records)
+[   21.7s]     keys for 4717565 records: 19s
+[   64.6s]     field name: 62s
+[   79.5s]     field skel: 77s
+[   89.1s]     field addr: 87s
+[  160.9s] [India] 20000/809986 queries, 300000 pairs
+[  200.3s] [India] 40000/809986 queries, 600000 pairs
+[  225.6s] [India] 60000/809986 queries, 900000 pairs
+[  260.8s] [India] 80000/809986 queries, 1200000 pairs
+[  296.3s] [India] 100000/809986 queries, 1500000 pairs
+[  327.2s] [India] 120000/809986 queries, 1800000 pairs
+[  362.0s] [India] 140000/809986 queries, 2100000 pairs
+[  399.3s] [India] 160000/809986 queries, 2400000 pairs
+[  427.9s] [India] 180000/809986 queries, 2700000 pairs
+[  462.4s] [India] 200000/809986 queries, 3000000 pairs
+[  495.8s] [India] 220000/809986 queries, 3300000 pairs
+[  528.5s] [India] 240000/809986 queries, 3600000 pairs
+[  564.5s] [India] 260000/809986 queries, 3900000 pairs
+[  597.4s] [India] 280000/809986 queries, 4200000 pairs
+[  628.4s] [India] 300000/809986 queries, 4500000 pairs
+[  667.2s] [India] 320000/809986 queries, 4800000 pairs
+[  702.1s] [India] 340000/809986 queries, 5100000 pairs
+[  736.2s] [India] 360000/809986 queries, 5400000 pairs
+[  769.4s] [India] 380000/809986 queries, 5700000 pairs
+[  805.1s] [India] 400000/809986 queries, 6000000 pairs
+[  843.1s] [India] 420000/809986 queries, 6300000 pairs
+[  870.8s] [India] 440000/809986 queries, 6600000 pairs
+[  901.5s] [India] 460000/809986 queries, 6900000 pairs
+[  938.9s] [India] 480000/809986 queries, 7200000 pairs
+[  969.7s] [India] 500000/809986 queries, 7500000 pairs
+[ 1003.9s] [India] 520000/809986 queries, 7800000 pairs
+[ 1036.1s] [India] 540000/809986 queries, 8100000 pairs
+[ 1072.3s] [India] 560000/809986 queries, 8400000 pairs
+[ 1100.2s] [India] 580000/809986 queries, 8700000 pairs
+[ 1143.4s] [India] 600000/809986 queries, 9000000 pairs
+[ 1181.6s] [India] 620000/809986 queries, 9300000 pairs
+[ 1222.4s] [India] 640000/809986 queries, 9600000 pairs
+[ 1257.1s] [India] 660000/809986 queries, 9900000 pairs
+[ 1294.6s] [India] 680000/809986 queries, 10200000 pairs
+[ 1330.2s] [India] 700000/809986 queries, 10500000 pairs
+[ 1367.2s] [India] 720000/809986 queries, 10800000 pairs
+[ 1401.6s] [India] 740000/809986 queries, 11100000 pairs
+[ 1429.4s] [India] 760000/809986 queries, 11400000 pairs
+[ 1461.6s] [India] 780000/809986 queries, 11700000 pairs
+[ 1492.7s] [India] 800000/809986 queries, 12000000 pairs
+[ 1790.7s] [India] matches: 2613052 pairs, 756760 S1 with >=1 match
+[ 1790.7s] [India] done (809986 queries)
+[ 1790.7s] building v2 index for US (3817031 records)
+[ 1806.0s]     keys for 3817031 records: 12s
+[ 1842.2s]     field name: 48s
+[ 1856.0s]     field skel: 62s
+[ 1861.6s]     field addr: 68s
+[ 1922.4s] [US] 20000/663106 queries, 12449790 pairs
+[ 1948.9s] [US] 40000/663106 queries, 12749790 pairs
+[ 1979.7s] [US] 60000/663106 queries, 13049790 pairs
+[ 2003.0s] [US] 80000/663106 queries, 13349790 pairs
+[ 2033.0s] [US] 100000/663106 queries, 13649790 pairs
+[ 2060.3s] [US] 120000/663106 queries, 13949790 pairs
+[ 2088.7s] [US] 140000/663106 queries, 14249790 pairs
+[ 2116.1s] [US] 160000/663106 queries, 14549790 pairs
+[ 2145.6s] [US] 180000/663106 queries, 14849790 pairs
+[ 2175.4s] [US] 200000/663106 queries, 15149790 pairs
+[ 2204.2s] [US] 220000/663106 queries, 15449790 pairs
+[ 2231.2s] [US] 240000/663106 queries, 15749790 pairs
+[ 2259.3s] [US] 260000/663106 queries, 16049790 pairs
+[ 2287.6s] [US] 280000/663106 queries, 16349790 pairs
+[ 2311.0s] [US] 300000/663106 queries, 16649790 pairs
+[ 2340.9s] [US] 320000/663106 queries, 16949790 pairs
+[ 2372.5s] [US] 340000/663106 queries, 17249790 pairs
+[ 2400.8s] [US] 360000/663106 queries, 17549790 pairs
+[ 2427.8s] [US] 380000/663106 queries, 17849790 pairs
+[ 2454.1s] [US] 400000/663106 queries, 18149790 pairs
+[ 2482.5s] [US] 420000/663106 queries, 18449790 pairs
+[ 2513.3s] [US] 440000/663106 queries, 18749790 pairs
+[ 2547.0s] [US] 460000/663106 queries, 19049790 pairs
+[ 2574.9s] [US] 480000/663106 queries, 19349790 pairs
+[ 2601.1s] [US] 500000/663106 queries, 19649790 pairs
+[ 2630.2s] [US] 520000/663106 queries, 19949790 pairs
+[ 2658.3s] [US] 540000/663106 queries, 20249790 pairs
+[ 2686.1s] [US] 560000/663106 queries, 20549790 pairs
+[ 2716.1s] [US] 580000/663106 queries, 20849790 pairs
+[ 2745.6s] [US] 600000/663106 queries, 21149790 pairs
+[ 2775.4s] [US] 620000/663106 queries, 21449790 pairs
+[ 2802.7s] [US] 640000/663106 queries, 21749790 pairs
+[ 2827.6s] [US] 660000/663106 queries, 22049790 pairs
+[ 3049.6s] [US] matches: 2235291 pairs, 624761 S1 with >=1 match
+[ 3049.6s] [US] done (663106 queries)
+[ 3049.6s] building v2 index for France (1434993 records)
+[ 3057.9s]     keys for 1434993 records: 5s
+[ 3070.7s]     field name: 18s
+[ 3076.4s]     field skel: 24s
+[ 3078.8s]     field addr: 26s
+[ 3110.6s] [France] 20000/259452 queries, 22396380 pairs
+[ 3128.0s] [France] 40000/259452 queries, 22696380 pairs
+[ 3145.9s] [France] 60000/259452 queries, 22996380 pairs
+[ 3163.5s] [France] 80000/259452 queries, 23296380 pairs
+[ 3178.9s] [France] 100000/259452 queries, 23596380 pairs
+[ 3196.1s] [France] 120000/259452 queries, 23896380 pairs
+[ 3211.4s] [France] 140000/259452 queries, 24196380 pairs
+[ 3227.5s] [France] 160000/259452 queries, 24496380 pairs
+[ 3243.9s] [France] 180000/259452 queries, 24796380 pairs
+[ 3259.7s] [France] 200000/259452 queries, 25096380 pairs
+[ 3275.6s] [France] 220000/259452 queries, 25396380 pairs
+[ 3290.8s] [France] 240000/259452 queries, 25696380 pairs
+[ 3392.1s] [France] calibrated threshold 0.877: matches/S1 3.433 -> 3.291 (target 3.291)
+[ 3394.1s] [France] matches: 853926 pairs, 247445 S1 with >=1 match
+[ 3394.1s] [France] done (259452 queries)
+[ 3395.5s] COMPLETE: 1732544 S1 entities, 25988160 pairs -> ..\..\output_v3

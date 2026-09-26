@@ -1085,5 +1085,174 @@ match even when it looks unlike the S1 record).
 
 ---
 
+## PHASE 17 — Rules review, candidate-set reduction, France, one-owner structure
+
+**Rules re-read** (README, organizer emails, guidelines PDF):
+- **Candidate-set size is judged:** "the approach that generates a smaller candidate set per Source 1 entity will be ranked higher". `candidate_pairs.tsv` must be exactly the set the final model scores.
+- **France** is 15% of test S1 (259,452 entities) with no training data.
+- Models must be MIT/Apache and ≤ 8B parameters; no external data; deadline 27 Sep 11:59 PM IST; 5 submissions/day.
+
+**Measured on the 20k holdout** (stage-2 predictions):
+- 526 false-match pairs, and **53% of them are records that truly belong to another S1 entity**. The whole train ground truth has **0 of 7.64M** S2/S3 records shared between S1 entities, so each record has one owner.
+- 3,898 retrieved true pairs are not predicted; 2,594 true pairs are never retrieved.
+- Candidates per S1 are 76.6; the top 15 by stage-2 probability keep 100% of retrieved true pairs.
+
+**Rejected for time (user decision):** transformer cross-encoder, LSTM/RNN and GNN models. Literature (Ditto, DeepMatcher/Magellan comparisons, Kaggle Foursquare 2022 solutions) favours GBDT with rich features plus graph post-processing at this scale; cross-encoders help, but need GPU time we don't have.
+
+### 17.1 Cascade to the top 15 (`infer.py`, `CASCADE = 15`)
+
+Stage 1 scores the blocking union (≤ 80 per S1). Only each S1's 15 best by stage-1 probability go to stage 2, and exactly those are written to `candidate_pairs.tsv`.
+
+End-to-end check on 2,858 holdout entities: **F0.5 0.9615, unchanged**. Candidates per S1: **15.0, down from 76.6**, so the test candidate file shrinks from 132M to ~26M pairs.
+
+### 17.2 France hardening without retraining
+
+Every new rule touches tokens that appear essentially only in French records, so the US/India keys and the trained models stay valid.
+- `normalize.py`:
+  - French legal forms removed from name keys (sarl, sasu, eurl, sci, snc, selarl, ei, cie);
+  - French street abbreviations expanded (r→rue, bd, imp, q→quai, chem, rte, fbg, pass, ndeg);
+  - department/region pairs collapsed to one token (Nord / Pas-de-Calais / Hauts-de-France → `hdf`; Gironde / Nouvelle-Aquitaine → `naq`; Loire-Atlantique / Pays de la Loire → `pdl`).
+- `diff_features.py`: French legal forms folded into the existing classes, each distinct form into a different class (SARL~LLC, EURL~LLP, SAS~Corp, SASU~Inc, SCI~Co, SA/SNC/EI~other), so "same form / conflict" signals transfer.
+- `infer.py`: French equivalents added to the learned decoy words (france, groupe, holding, sud, ouest).
+
+Example: "30 Rue Saint Roch, Tourcoing, Hauts-de-France" → `30 rue saint roch tourcoing hdf`.
+
+### 17.3 Stage 3 — competition between S1 entities (`src/v2/stage3.py`)
+
+Features per (S1, record) pair, computed after a whole country is scored:
+- this S1's stage-1/2 probabilities and within-entity rank;
+- the best **other** S1's probability for the same record;
+- the number of other S1 entities claiming the record at ≥ 0.5;
+- the margin to the best other claimant, and an is-best flag.
+
+This is a cheap message-passing step over the S1↔record candidate graph. It's trained on out-of-sample predictions: a full forward pass over all 2.2M train S1, using S1 entities that were never in the stage-1/2 training set. It's evaluated on the same 20k holdout against both the stage-2 baseline and a plain "drop if another S1 claims it more strongly" rule.
+
+**Train forward pass:** 2,206,821 S1, 33.1M top-15 pairs, 3,692 s.
+
+**Stage-3 training:** 300k out-of-sample S1 entities (4.5M pairs), LightGBM (31 leaves), entity-grouped 5-fold CV.
+
+| Holdout (20,000 entities) | macro F0.5 |
+|---|---|
+| stage 2 + rule, top-15 cascade (baseline) | 0.9618 |
+| plain one-owner rule, margin 0 / 0.05 / 0.1 / 0.2 | 0.9645 / 0.9638 / 0.9631 / 0.9625 |
+| **stage 3 (learned competition model)** | **0.9680** (+0.0062) |
+
+- Stage-3 5-fold CV: 0.9671, against 0.9610 for stage 2 on the same S1 entities. The rule is t = 0.55, α = 0.7.
+- `c_margin` (own p2 minus the best competing S1's p2) carries 87% of the gain, which confirms the one-owner structure is the signal.
+- Per country (plain rule, US holdout): 0.9708 → 0.9729.
+
+### 17.4 France calibration (`infer.py --calibrate France`)
+
+The first v2 leaderboard score (0.93) against the 0.962 US/India holdout implies France ≈ 0.76.
+
+The v2 test predictions confirm over-matching in France:
+
+| Country | Predicted matches per S1 | S1 with no prediction |
+|---|---|---|
+| France | 3.73 | 3.2% |
+| India | 3.14 | 6.8% |
+| US | 3.29 | 6.0% |
+| True rate (train, both countries) | 3.46 | 5.6% |
+
+Sampled French false merges are decoys the model didn't reject:
+- word substitution plus a different house number ("Saint-Nazaire Club, 60 Rue…" → "Saint-Nazaire Sportive SAS, 78 Rue…");
+- legal-form change (SAS → SNC);
+- unit change (46 → 67).
+
+The generator's match structure is identical across countries, so France's decision threshold is raised, with no labels, until its predicted matches per S1 equal the rate the same model predicts on US/India in the same run. A stricter threshold drops the weakest, decoy-like predictions first. This is prior matching (label-shift threshold calibration) applied to the unseen domain.
+
+### 17.5 Final v3 test run
+
+Command: `python -m src.v2.infer --source-dir ../../dataset/test --out-dir ../../output_v3 --stage3 --calibrate France`
+
+**Run:** 3,395 s (57 min), including rebuilding all three test indexes with the French-aware normalization.
+
+**Candidates:** 25,988,160 pairs (15 per S1), down from 132M in v2.
+
+**France calibration:** the French rules plus stage 3 had already cut France to 3.43 matches per S1 (from 3.73). Calibration raised France's threshold to 0.877, giving 3.29 matches per S1, the US/India rate.
+
+| Country | v2 matches/S1 | v2 empty | v3 matches/S1 | v3 empty |
+|---|---|---|---|---|
+| France | 3.73 | 3.2% | 3.29 | 4.6% |
+| India | 3.14 | 6.8% | 3.23 | 6.6% |
+| US | 3.29 | 6.0% | 3.37 | 5.8% |
+
+**Validator:** official validator PASS with `--candidate` and `--check-ids`. The candidate file is now small enough for the full check (21 s).
+
+**Folders:**
+- `output/` = v3 (final);
+- `output_v2/` = the previous v2 submission (leaderboard 0.93);
+- `output_v1_fast/` = the Phase 15 fast baseline.
+
+---
+
+## PHASE 18 — Leaderboard 0.949; generic unseen-country handling; text features
+
+**Leaderboard after v3: 0.949** (v2: 0.93). With the US/India holdout at 0.968, this implies France ≈ 0.84 (was ≈ 0.76).
+
+**Requirement:** no hard-coded locations; new countries must be handled automatically.
+
+### 18.1 Removed France-specific code; replaced with label-free, data-driven handling
+
+- **Unseen countries are detected from the data:** any test country absent from the training pairs (`v2_pairs/train.npz` → `ent_country`). No country name appears in code.
+- **Legal forms learned per unseen country** (`normalize.learn_country_profile`):
+  - rule: tokens (≤ 5 characters, ≥ 1.5% share) that end the clean, deduplicated S1 names;
+  - learned for France with no hints: `sarl, sas, eurl, sa, sasu, sci, ei`;
+  - the same statistic on US/India recovers llc/inc/corp/pc/pllc and ltd/llp/co.
+
+  They're stored as `profile.json` in the country index, applied per process (`set_country_profile`), and folded into distinct legal-form classes by frequency rank. Training countries have no profile, so their behaviour is unchanged.
+- **Decoy words:** the country's own name, from the `country` column, is added to the decoy set for every country. Training had learned "india" as a decoy word from labels. The hand-written French words (groupe, holding, sud, ouest) were removed.
+- **Hand-written French region/department table removed.**
+- **Two-knob prior matching** for unseen countries, since the generator gives every country the same structure (train: 3.46 true matches per S1 and 5.6% singletons in both US and India):
+  - an entity-level gate `t_top` (no match unless the best score reaches it) matches the trained countries' predicted *empty* share;
+  - the pair threshold `t` then matches their predicted *matches per S1*.
+
+  Smoke test on France: 3.81 → 3.28 matches per S1, 5.0% → 6.0% empty.
+
+**Tried and rejected:**
+- **`indic-transliteration`** (ITRANS romanization, MIT license): it adds inherent vowels and anusvaras ("impeksa praiveta limiteda"), so similarity to the English originals is *worse* (token-set 29–73) than `unidecode` + consonant skeleton (skeleton ratio 71–100) on 10 real transliterated pairs. Machine translation models were rejected too: they rarely have an allowed license and would take hours for about 500k names.
+- **Learned area-alias table** (`src/v2/area_alias.py`, sparse co-occurrence + IDF-weighted context cosine): it found real aliases (`mhaaraassttr→maharashtra`, `bihaar→bihar`, `nord→hauts de france`, `st nazaire→saint nazaire`) but also merged distinct neighbouring cities (`dunkerque→lille`, `merignac→bordeaux`), which would create false matches. Not used.
+
+### 18.2 Stage 3 + edit-distance text features (`src/v2/textsim.py`)
+
+Nine rapidfuzz features (vectorized C++) on the normalized views:
+- name: token-set, token-sort, Jaro-Winkler, space-free Levenshtein and partial ratios;
+- skeleton ratio;
+- address: token-set and token-sort ratios;
+- a flag for a candidate name in non-Latin script.
+
+They're computed inside the inference workers for the top-15 pairs.
+
+| Holdout (20,000 entities) | macro F0.5 |
+|---|---|
+| stage 2 | 0.9618 |
+| stage 3 (competition) | 0.9680 (CV 0.9671) |
+| **stage 3 (competition + text)** | **0.9700** (CV 0.9696) — chosen by CV |
+
+**Bias / context report** (holdout per-entity F0.5, stage 2 → final):
+
+| Segment | Entities | F0.5 |
+|---|---|---|
+| US | 11,968 | 0.9708 → 0.9769 |
+| India | 8,032 | 0.9484 → 0.9599 |
+| entities with a non-Latin-script true copy | 2,319 | 0.9486 → 0.9619 |
+| singletons | 1,115 | 0.9641 → 0.9641 |
+| 1–2 true matches | 4,503 | 0.9323 → 0.9478 |
+| 3+ true matches | 14,382 | 0.9709 → 0.9774 |
+
+No segment degrades. India and entities with few copies are the remaining weak spots. (S1 addresses are never empty in the holdout.)
+
+### 18.3 Final v4 test run (in progress, 23:09)
+
+Command: `python -m src.v2.infer --source-dir ../../dataset/test --out-dir ../../output_v4 --stage3 --dump ../../output_v4_dump`
+
+- The per-pair scores and text features are saved, so a later stage-3 change can be re-applied without redoing retrieval.
+- The run rebuilds the French index automatically, because its learned profile changed from the smoke-test sample.
+- Results will be appended here.
+
+**Outlook on 0.989:** the perfect-classifier ceiling on our candidates is 0.990 (US) / 0.985 (US+India), and France (15%) has no labels. 0.989 overall is not reachable with this approach. The expected leaderboard for v4 is ~0.955–0.965.
+
+---
+
 *(Final validator run, submission packaging in Phase 17 — appended below as
 executed.)*

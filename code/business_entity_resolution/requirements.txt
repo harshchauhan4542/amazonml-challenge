@@ -9,3 +9,8 @@ polars==1.44.2
 scikit-learn==1.6.1
 lightgbm==4.7.0
 scipy==1.15.2
+# v2 pipeline (src/v2): numba kernels, transliteration, parquet I/O for polars
+numba==0.67.0
+llvmlite==0.49.0
+Unidecode==1.4.0
+pyarrow==21.0.0

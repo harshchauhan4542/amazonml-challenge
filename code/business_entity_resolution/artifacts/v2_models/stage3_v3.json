@@ -1,0 +1,25 @@
+{
+ "features": [
+  "p1",
+  "p2",
+  "g_max",
+  "g_ratio",
+  "g_rank",
+  "g_second",
+  "g_n05",
+  "c_max_other_p2",
+  "c_max_other_p1",
+  "c_n_other05",
+  "c_margin",
+  "c_is_best",
+  "c_n_claims"
+ ],
+ "rule": [
+  0.5500000000000002,
+  0.7,
+  0.5500000000000002
+ ],
+ "cv_f05": 0.9670841455125447,
+ "holdout_f05": 0.9680432315767277,
+ "holdout_baseline": 0.9618253903950846
+}

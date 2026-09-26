@@ -1,0 +1,39 @@
+{
+ "features": [
+  "p1",
+  "p2",
+  "g_max",
+  "g_ratio",
+  "g_rank",
+  "g_second",
+  "g_n05",
+  "c_max_other_p2",
+  "c_max_other_p1",
+  "c_n_other05",
+  "c_margin",
+  "c_is_best",
+  "c_n_claims",
+  "rf_name_tset",
+  "rf_name_tsort",
+  "rf_name_jw",
+  "rf_name_lev_nospace",
+  "rf_name_partial",
+  "rf_skel_ratio",
+  "rf_addr_tset",
+  "rf_addr_tsort",
+  "rf_cand_nonlatin"
+ ],
+ "text_features": true,
+ "rule": [
+  0.5000000000000001,
+  0.7,
+  0.5000000000000001
+ ],
+ "cv_f05": 0.96956637930072,
+ "holdout_f05": 0.9700364749844937,
+ "holdout_baseline": 0.9618253903950846,
+ "train_countries": [
+  "India",
+  "US"
+ ]
+}

@@ -36,6 +36,18 @@ _LEGAL = [
     (7, re.compile(r"\b(co|company)\b")),
     (8, re.compile(r"\b(lp|plc|pc|pllc)\b")),
 ]
+# Countries without training labels get their legal forms LEARNED from their own clean S1
+# names (see `learn_country_profile`), not from a hand-written list. Each learned form is
+# folded into a different existing class (by frequency rank) so the trained "same form" /
+# "form conflict" signals transfer. Empty for the training countries.
+_LEARNED_LEGAL: dict[str, int] = {}
+_RANK_CLASSES = [3, 5, 2, 8, 4, 7, 6, 1]
+
+
+def set_learned_legal(tokens) -> None:
+    _LEARNED_LEGAL.clear()
+    for i, t in enumerate(tokens):
+        _LEARNED_LEGAL[t] = _RANK_CLASSES[i % len(_RANK_CLASSES)]
 
 
 def _flat(s: str) -> str:
@@ -44,6 +56,11 @@ def _flat(s: str) -> str:
 
 def legal_form(raw_name: str) -> int:
     s = _flat(raw_name)
+    if _LEARNED_LEGAL:
+        for t in s.split():
+            c = _LEARNED_LEGAL.get(t)
+            if c:
+                return c
     for code, rx in _LEGAL:
         if rx.search(s):
             return code

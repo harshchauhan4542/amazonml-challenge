@@ -9,11 +9,28 @@ Unfamiliar term? See the **Glossary** at the end.
 |---|---|---|
 | True matches retrieved by blocking | 63.3% | 96.3% |
 | Ceiling (perfect classifier on candidates) | 0.771 | 0.985 |
-| 5-fold entity-grouped CV | — | **0.9605** |
-| Untouched holdout (20k entities) | 0.7074 | **0.9618** |
-| Full test run | 5-6 h | **49 min** (incl. one-time index build) |
+| 5-fold entity-grouped CV | — | 0.9605 → 0.9671 (stage 3) → **0.9696** (stage 3 + text features) |
+| Untouched holdout (20k entities) | 0.7074 | 0.9618 → 0.9680 (stage 3) → **0.9700** (stage 3 + text features) |
+| Leaderboard | — | v2 0.93 → v3 **0.949** → v4 pending |
+| Candidates per S1 | 60 | **15** (cascade) |
+| Full test run | 5-6 h | **57 min** (incl. index builds) |
 
-Submission: `output_v2/` — official validator PASS.
+Final submission: `output/` (v3) — official validator PASS (incl. `--check-ids`).
+
+**v3** adds three things on top of v2:
+- **Top-15 cascade:** candidates per S1 cut from 77 to 15.
+- **Stage-3 competition model:** each S2/S3 record has one owner, so the model uses competing S1 entities' scores.
+- **France fixes.**
+
+**v4** makes unseen-country handling generic and adds text features:
+- **Unseen countries are detected from the data**, with no country names in the code.
+- **Their legal forms are learned from their own S1 names**, which gave France sarl/sas/eurl/sa/sasu/sci/ei.
+- **The country's own name is a decoy word** for every country.
+- **Two-knob prior calibration:** the "no match" rate and matches per S1 are set equal to the trained countries'.
+- **Stage 3 gains 9 edit-distance features** (Levenshtein, Jaro-Winkler, token-set/sort ratios; rapidfuzz), taking the holdout to 0.9700.
+- **Tried and rejected** (measured):
+  - `indic-transliteration` romanized worse than `unidecode` + skeleton;
+  - a learned area-alias table merged distinct cities.
 
 ## Pipeline
 
@@ -51,6 +68,19 @@ Difference features gave the largest single classifier gain: **0.930 → 0.958**
 - Retrieval computed once per distinct name (36% of test names repeat); round-1 results cached for seed expansion.
 - `OPENBLAS_NUM_THREADS=1`: removed ~580 MB of unused buffers per worker that caused paging.
 - Lazy loading of S2/S3 data, sequential pre-read of index files, per-record feature inputs precomputed in the index.
+
+## Bias check (holdout, final model)
+
+| Segment | Entities | F0.5 |
+|---|---|---|
+| US | 11,968 | 0.977 |
+| India | 8,032 | 0.960 |
+| entities with a non-Latin-script copy | 2,319 | 0.962 |
+| singletons | 1,115 | 0.964 |
+| 1–2 true matches | 4,503 | 0.948 |
+| 3+ true matches | 14,382 | 0.977 |
+
+No segment got worse with the later stages. The remaining weak spots are India and entities with few copies.
 
 ## Remaining gap to the 0.985 target
 

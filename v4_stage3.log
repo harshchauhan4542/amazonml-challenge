@@ -1,0 +1,20 @@
+[    83s] India: 883188 S1 in dump, stage-3 train S1 120062, holdout S1 8032
+[   204s] US: 1323633 S1 in dump, stage-3 train S1 179937, holdout S1 11968
+[   204s] stage-3 train pairs 4499985 (0.222 pos), holdout pairs 300000, holdout S1 20000
+[   204s] HOLDOUT baseline (stage 2 + rule, top-15 cascade): 0.9618
+[   437s] stage 3 [competition]: 5-fold CV 0.9671  HOLDOUT 0.9680  rule (0.5500000000000002, 0.7, 0.5500000000000002)
+[  1176s] stage 3 [competition+text]: 5-fold CV 0.9696  HOLDOUT 0.9700  rule (0.5000000000000001, 0.7, 0.5000000000000001)
+[  1176s] chosen: competition+text (CV 0.9696, holdout 0.9700, stage-2 baseline 0.9618)
+[  1176s] gain: c_margin=0.815, p2=0.157, p1=0.012, c_max_other_p1=0.002, rf_addr_tsort=0.002, rf_addr_tset=0.001, rf_name_tset=0.001, c_is_best=0.001, c_max_other_p2=0.001, c_n_claims=0.001, rf_skel_ratio=0.001, rf_name_partial=0.001
+[  1176s]   all                          n= 20000  stage2 0.9618 -> stage3 0.9700
+[  1176s]   country=India                n=  8032  stage2 0.9484 -> stage3 0.9599
+[  1176s]   country=US                   n= 11968  stage2 0.9708 -> stage3 0.9769
+[  1176s]   has non-Latin true copy      n=  2319  stage2 0.9486 -> stage3 0.9619
+C:\Users\harsh\Amazon\code\business_entity_resolution\src\v2\stage3.py:240: RuntimeWarning: Mean of empty slice.
+  log(f"  {s:28s} n={int(msk.sum()):6d}  stage2 {f_old[msk].mean():.4f} -> stage3 {f_new[msk].mean():.4f}")
+C:\Users\harsh\AppData\Roaming\Python\Python313\site-packages\numpy\_core\_methods.py:145: RuntimeWarning: invalid value encountered in scalar divide
+  ret = ret.dtype.type(ret / rcount)
+[  1176s]   S1 address empty             n=     0  stage2 nan -> stage3 nan
+[  1176s]   singleton (no true match)    n=  1115  stage2 0.9641 -> stage3 0.9641
+[  1176s]   1-2 true matches             n=  4503  stage2 0.9323 -> stage3 0.9478
+[  1176s]   3+ true matches              n= 14382  stage2 0.9709 -> stage3 0.9774

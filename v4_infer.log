@@ -1,0 +1,8 @@
+[    0.8s] training countries ['India', 'US']; unseen (label-free handling): ['France']
+[   54.7s] [India] 20000/809986 queries, 300000 pairs
+[  103.0s] [India] 40000/809986 queries, 600000 pairs
+[  150.2s] [India] 60000/809986 queries, 900000 pairs
+[  207.5s] [India] 80000/809986 queries, 1200000 pairs
+[  249.6s] [India] 100000/809986 queries, 1500000 pairs
+[  285.9s] [India] 120000/809986 queries, 1800000 pairs
+[  327.0s] [India] 140000/809986 queries, 2100000 pairs

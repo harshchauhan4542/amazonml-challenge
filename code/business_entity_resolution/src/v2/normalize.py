@@ -38,6 +38,9 @@ _ADDR_ABBREV = {
     "n": "north", "s": "south", "e": "east", "w": "west", "ne": "northeast", "nw": "northwest",
     "se": "southeast", "sw": "southwest", "mt": "mount", "ft": "fort", "hts": "heights",
     "ngr": "nagar", "rd.": "road", "mg": "mg", "no": "number", "nr": "near", "opp": "opposite",
+    # French street types (test-only country)
+    "r": "rue", "bd": "boulevard", "bld": "boulevard", "imp": "impasse", "q": "quai", "chem": "chemin",
+    "rte": "route", "fbg": "faubourg", "allee": "allee", "pass": "passage", "ndeg": "number",
 }
 
 _US_STATES = {
@@ -59,6 +62,37 @@ _STATE_2W_RE = re.compile(r"\b(" + "|".join(_US_STATES_2W) + r")\b")
 _ADDR_DROP = {"null", "none", "nan", "na"}
 
 
+# Legal-form tokens learned from an unseen country's own S1 names (empty for training
+# countries, whose vocabulary above was learned with labels). Set per process by
+# `set_country_profile`, which `CountryIndex` calls when it opens a country.
+_LEARNED_SUFFIX: set[str] = set()
+
+
+def set_country_profile(profile: dict | None) -> None:
+    from src.v2.diff_features import set_learned_legal
+
+    tokens = (profile or {}).get("legal_tokens", [])
+    _LEARNED_SUFFIX.clear()
+    _LEARNED_SUFFIX.update(tokens)
+    set_learned_legal(tokens)
+
+
+def learn_country_profile(s1_names, min_share: float = 0.015, max_len: int = 5, top: int = 12) -> dict:
+    """Label-free legal-form vocabulary for a country: in the clean, deduplicated S1
+    reference, legal forms dominate the last token of names (US: llc/inc/corp/pc/pllc,
+    India: ltd/llp/co, France: sarl/sas/eurl/sa/sasu/sci/ei)."""
+    from collections import Counter
+
+    last, n = Counter(), 0
+    for s in s1_names:
+        t = _base(s).split()
+        if len(t) >= 2:
+            n += 1
+            last[t[-1]] += 1
+    toks = [w for w, c in last.most_common(40) if n and c / n >= min_share and len(w) <= max_len and not w.isdigit()]
+    return {"legal_tokens": toks[:top]}
+
+
 def _base(s: str) -> str:
     if not s:
         return ""
@@ -70,7 +104,7 @@ def name_key(s: str) -> str:
     """Latin-script, suffix-free, phone-free name with repeated letters collapsed."""
     s = _LONG_DIGITS.sub(" ", _base(s))
     toks = [_REPEAT.sub(r"\1", t) for t in s.split()]
-    toks = [t for t in toks if t not in _SUFFIX_TOKENS]
+    toks = [t for t in toks if t not in _SUFFIX_TOKENS and t not in _LEARNED_SUFFIX]
     return " ".join(toks)
 
 

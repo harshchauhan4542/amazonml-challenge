@@ -109,7 +109,14 @@ class Field:
 
 class CountryIndex:
     def __init__(self, cdir: Path):
+        from src.v2.index import load_profile
+        from src.v2.normalize import set_country_profile
+
         self.cdir = cdir
+        # Per-process normalization profile of this country (learned legal forms for a
+        # country without training labels; empty for training countries).
+        self.profile = load_profile(Path(cdir))
+        set_country_profile(self.profile)
         self.fields = {f: Field(cdir / f) for f in FIELD_NAMES}
         self.ex_keys = np.load(cdir / "ex_keys.npy", mmap_mode="r")
         self.ex_rows = np.load(cdir / "ex_rows.npy", mmap_mode="r")

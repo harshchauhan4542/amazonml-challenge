@@ -17,3 +17,13 @@ output_v2/candidate_pairs.tsv
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Added for v3 push: more >100 MB intermediates
+**/candidate_pairs.tsv
+*.npz
+!code/business_entity_resolution/artifacts/v2_models/*.npz
+output_v3_dump/
+code/business_entity_resolution/artifacts/v2_trainpass/
+team_submission.zip
+# v4 run in progress / incomplete
+output_v4/
