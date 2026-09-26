@@ -1,0 +1,22 @@
+[     1s] 6000 val S1 entities; S2/S3 per country {'US': 6186873, 'India': 4133346}
+[     1s] building v2 index for India
+[    18s]     keys for 4133346 records: 16s
+[    55s]     field name: 52s
+[    68s]     field skel: 65s
+[    76s]     field addr: 73s
+[    85s] India: 2440 queries in 4.1s
+[    85s] building v2 index for US
+[   103s]     keys for 6186873 records: 16s
+[   163s]     field name: 76s
+[   183s]     field skel: 96s
+[   191s]     field addr: 103s
+[   201s] US: 3560 queries in 5.7s
+[   203s] union candidates/query: mean 84.0, p95 181
+[   203s] name+skel+addr         | N=20: recall 0.8597 ceilF0.5 0.9371 | N=30: recall 0.8684 ceilF0.5 0.9409 | N=50: recall 0.8964 ceilF0.5 0.9521 | N=80: recall 0.9299 ceilF0.5 0.9715 | N=all: recall 0.9522 ceilF0.5 0.9819
+[   204s] max(name,skel)+addr    | N=20: recall 0.9330 ceilF0.5 0.9751 | N=30: recall 0.9381 ceilF0.5 0.9769 | N=50: recall 0.9434 ceilF0.5 0.9785 | N=80: recall 0.9486 ceilF0.5 0.9808 | N=all: recall 0.9522 ceilF0.5 0.9819
+[   204s] name+addr              | N=20: recall 0.9127 ceilF0.5 0.9643 | N=30: recall 0.9182 ceilF0.5 0.9667 | N=50: recall 0.9273 ceilF0.5 0.9710 | N=80: recall 0.9444 ceilF0.5 0.9787 | N=all: recall 0.9522 ceilF0.5 0.9819
+[   205s] max(n,s)+addr+exact    | N=20: recall 0.8123 ceilF0.5 0.8902 | N=30: recall 0.8239 ceilF0.5 0.8956 | N=50: recall 0.8418 ceilF0.5 0.9080 | N=80: recall 0.9055 ceilF0.5 0.9549 | N=all: recall 0.9522 ceilF0.5 0.9819
+[   205s] channel N: finds 0.6221 of true edges; uniquely 0.0113
+[   205s] channel S: finds 0.5406 of true edges; uniquely 0.0032
+[   205s] channel A: finds 0.8381 of true edges; uniquely 0.2475
+[   205s] channel X: finds 0.4316 of true edges; uniquely 0.0088

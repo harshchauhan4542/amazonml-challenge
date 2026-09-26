@@ -1,0 +1,26 @@
+[eda] auditing train_source1 (..\..\dataset\train\train_source1.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done train_source1: 2206821 rows
+[eda] auditing train_source2 (..\..\dataset\train\train_source2.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done train_source2: 5034616 rows
+[eda] auditing train_source3 (..\..\dataset\train\train_source3.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done train_source3: 5285603 rows
+[eda] auditing test_source1 (..\..\dataset\test\test_source1.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done test_source1: 1732544 rows
+[eda] auditing test_source2 (..\..\dataset\test\test_source2.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done test_source2: 4887273 rows
+[eda] auditing test_source3 (..\..\dataset\test\test_source3.tsv) ...
+D:\Placement Prep\Amazon\code\business_entity_resolution\src\data\eda.py:104: UserWarning: This pattern is interpreted as a regular expression, and has match groups. To actually get the groups, use str.extract.
+  suffix_hits = int(sample["business_name"].str.contains(legal_suffix_re).sum())
+[eda] done test_source3: 5082316 rows
+[eda] auditing ground truth ...
+[eda] complete.

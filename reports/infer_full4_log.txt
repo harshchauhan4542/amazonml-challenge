@@ -1,0 +1,97 @@
+[infer] using threshold=0.955
+[infer] processing countries: ['France', 'India', 'US']
+[infer] country='France': 259452 S1 queries against 1434993 S2/S3 records in 1 shard(s)
+    [index] normalize names+addresses: 16.6s
+    [index] build exact-name index: 1.2s
+    [index] fit TF-IDF vocab on 200000 sample: 6.2s
+    [index]   transform chunk 200000/1434993
+    [index]   transform chunk 400000/1434993
+    [index]   transform chunk 600000/1434993
+    [index]   transform chunk 800000/1434993
+    [index]   transform chunk 1000000/1434993
+    [index]   transform chunk 1200000/1434993
+    [index]   transform chunk 1400000/1434993
+    [index]   transform chunk 1434993/1434993
+    [index] transform 1434993 docs -> 37035693 nnz: 42.1s
+    [index] build n-gram inverted index (posting lists); 67168/69271 cols probeable: 0.9s
+    [index] build digit-token index: 3.7s
+[blocking] cached index to artifacts\index_cache_test\index_France_shard0of1_1434993.pkl in 8.2s
+[blocking] loading cached index from artifacts\index_cache_test\index_France_shard0of1_1434993.pkl
+[blocking] loaded cached index (1434993 docs) in 2.3s
+    [candgen] 10000/100000 queries (29.0s for last 10000)
+    [candgen] 20000/100000 queries (30.7s for last 10000)
+    [candgen] 30000/100000 queries (28.7s for last 10000)
+    [candgen] 40000/100000 queries (29.1s for last 10000)
+    [candgen] 50000/100000 queries (29.2s for last 10000)
+    [candgen] 60000/100000 queries (28.9s for last 10000)
+    [candgen] 70000/100000 queries (29.1s for last 10000)
+    [candgen] 80000/100000 queries (28.9s for last 10000)
+    [candgen] 90000/100000 queries (28.7s for last 10000)
+    [infer] 100000/259452 S1 queries done (elapsed 693.1s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_France_shard0of1_1434993.pkl
+[blocking] loaded cached index (1434993 docs) in 2.1s
+    [candgen] 10000/100000 queries (28.8s for last 10000)
+    [candgen] 20000/100000 queries (28.6s for last 10000)
+    [candgen] 30000/100000 queries (28.8s for last 10000)
+    [candgen] 40000/100000 queries (29.0s for last 10000)
+    [candgen] 50000/100000 queries (28.9s for last 10000)
+    [candgen] 60000/100000 queries (28.8s for last 10000)
+    [candgen] 70000/100000 queries (29.1s for last 10000)
+    [candgen] 80000/100000 queries (28.7s for last 10000)
+    [candgen] 90000/100000 queries (29.0s for last 10000)
+    [infer] 200000/259452 S1 queries done (elapsed 1291.3s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_France_shard0of1_1434993.pkl
+[blocking] loaded cached index (1434993 docs) in 2.1s
+    [candgen] 5945/59452 queries (17.2s for last 5945)
+    [candgen] 11890/59452 queries (17.5s for last 5945)
+    [candgen] 17835/59452 queries (17.2s for last 5945)
+    [candgen] 23780/59452 queries (17.5s for last 5945)
+    [candgen] 29725/59452 queries (17.1s for last 5945)
+    [candgen] 35670/59452 queries (17.1s for last 5945)
+    [candgen] 41615/59452 queries (17.3s for last 5945)
+    [candgen] 47560/59452 queries (16.9s for last 5945)
+    [candgen] 53505/59452 queries (17.4s for last 5945)
+    [candgen] 59450/59452 queries (17.3s for last 5945)
+    [infer] 259452/259452 S1 queries done (elapsed 1647.9s total)
+[infer] country='France' done (elapsed 1650.2s)
+[infer] country='India': 809986 S1 queries against 4717565 S2/S3 records in 2 shard(s)
+    [index] normalize names+addresses: 46.9s
+    [index] build exact-name index: 2.1s
+    [index] fit TF-IDF vocab on 200000 sample: 6.1s
+    [index]   transform chunk 200000/2358782
+    [index]   transform chunk 400000/2358782
+    [index]   transform chunk 600000/2358782
+    [index]   transform chunk 800000/2358782
+    [index]   transform chunk 1000000/2358782
+    [index]   transform chunk 1200000/2358782
+    [index]   transform chunk 1400000/2358782
+    [index]   transform chunk 1600000/2358782
+    [index]   transform chunk 1800000/2358782
+    [index]   transform chunk 2000000/2358782
+    [index]   transform chunk 2200000/2358782
+    [index]   transform chunk 2358782/2358782
+    [index] transform 2358782 docs -> 67683669 nnz: 67.9s
+    [index] build n-gram inverted index (posting lists); 84420/88241 cols probeable: 1.9s
+    [index] build digit-token index: 8.2s
+[blocking] cached index to artifacts\index_cache_test\index_India_shard0of2_2358782.pkl in 13.7s
+    [index] normalize names+addresses: 41.2s
+    [index] build exact-name index: 2.4s
+    [index] fit TF-IDF vocab on 200000 sample: 6.6s
+    [index]   transform chunk 200000/2358783
+    [index]   transform chunk 400000/2358783
+    [index]   transform chunk 600000/2358783
+    [index]   transform chunk 800000/2358783
+    [index]   transform chunk 1000000/2358783
+    [index]   transform chunk 1200000/2358783
+    [index]   transform chunk 1400000/2358783
+    [index]   transform chunk 1600000/2358783
+    [index]   transform chunk 1800000/2358783
+    [index]   transform chunk 2000000/2358783
+    [index]   transform chunk 2200000/2358783
+    [index]   transform chunk 2358783/2358783
+    [index] transform 2358783 docs -> 71215970 nnz: 73.4s
+    [index] build n-gram inverted index (posting lists); 89741/93575 cols probeable: 2.1s
+    [index] build digit-token index: 8.5s
+[blocking] cached index to artifacts\index_cache_test\index_India_shard1of2_2358783.pkl in 13.4s
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 8.4s

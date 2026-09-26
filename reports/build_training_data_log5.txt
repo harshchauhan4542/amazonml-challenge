@@ -1,0 +1,39 @@
+[traindata] 40000 val + 40000 train_pool = 80000 S1 entities
+[traindata] feature computation parallelized across 6 worker processes
+[traindata] building index for country='US': 6186873 records
+    [index] normalize names+addresses: 65.7s
+    [index] build exact-name index: 8.5s
+    [index] fit TF-IDF vocab on 200000 sample: 7.4s
+    [index]   transform chunk 200000/6186873
+    [index]   transform chunk 400000/6186873
+    [index]   transform chunk 600000/6186873
+    [index]   transform chunk 800000/6186873
+    [index]   transform chunk 1000000/6186873
+    [index]   transform chunk 1200000/6186873
+    [index]   transform chunk 1400000/6186873
+    [index]   transform chunk 1600000/6186873
+    [index]   transform chunk 1800000/6186873
+    [index]   transform chunk 2000000/6186873
+    [index]   transform chunk 2200000/6186873
+    [index]   transform chunk 2400000/6186873
+    [index]   transform chunk 2600000/6186873
+    [index]   transform chunk 2800000/6186873
+    [index]   transform chunk 3000000/6186873
+    [index]   transform chunk 3200000/6186873
+    [index]   transform chunk 3400000/6186873
+    [index]   transform chunk 3600000/6186873
+    [index]   transform chunk 3800000/6186873
+    [index]   transform chunk 4000000/6186873
+    [index]   transform chunk 4200000/6186873
+    [index]   transform chunk 4400000/6186873
+    [index]   transform chunk 4600000/6186873
+    [index]   transform chunk 4800000/6186873
+    [index]   transform chunk 5000000/6186873
+    [index]   transform chunk 5200000/6186873
+    [index]   transform chunk 5400000/6186873
+    [index]   transform chunk 5600000/6186873
+    [index]   transform chunk 5800000/6186873
+    [index]   transform chunk 6000000/6186873
+    [index]   transform chunk 6186873/6186873
+    [index] transform 6186873 docs -> 239358764 nnz: 220.4s
+    [index] build n-gram inverted index (posting lists); 96685/107254 cols probeable: 9.8s

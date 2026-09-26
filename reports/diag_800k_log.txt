@@ -1,0 +1,22 @@
+[eval] s1=500 s23=1600000 (load took 1.5s)
+[blocking] building index for country='US': 800000 records
+    [index] normalize names+addresses: 9.1s
+    [index] build exact-name index: 0.6s
+    [index] fit TF-IDF vocab on 200000 sample: 8.0s
+    [index] transform 800000 docs -> 43499744 nnz: 33.5s
+Traceback (most recent call last):
+  File "D:\Placement Prep\Amazon\code\business_entity_resolution\src\blocking\evaluate_blocking.py", line 140, in <module>
+    main()
+    ~~~~^^
+  File "D:\Placement Prep\Amazon\code\business_entity_resolution\src\blocking\evaluate_blocking.py", line 64, in main
+    indices = build_partition_indices(s23, cfg)
+  File "D:\Placement Prep\Amazon\code\business_entity_resolution\src\blocking\candidate_generation.py", line 150, in build_partition_indices
+    indices[country] = CountryPartitionIndex(eids, names, addrs, cfg)
+                       ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Placement Prep\Amazon\code\business_entity_resolution\src\blocking\candidate_generation.py", line 129, in __init__
+    _log("build digit-token index")
+    ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Placement Prep\Amazon\code\business_entity_resolution\src\blocking\candidate_generation.py", line 78, in _log
+    print(f"    [index] {step}: {_time.time()-t:.1f}s", flush=True)
+                                 ~~~~~~~~~~~~^~
+TypeError: unsupported operand type(s) for -: 'float' and 'str'

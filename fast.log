@@ -1,0 +1,39 @@
+[    0.5s] loaded data; countries=['France', 'India', 'US']
+[   22.5s] [France] 50064/259452 queries, 1603048 pairs scored so far
+[   36.5s] [France] 100103/259452 queries, 3130542 pairs scored so far
+[   47.5s] [France] 150164/259452 queries, 4684421 pairs scored so far
+[   59.6s] [France] 200269/259452 queries, 6324548 pairs scored so far
+[   69.7s] [France] 250337/259452 queries, 7874078 pairs scored so far
+[   71.0s] [France] done
+[  113.0s] [India] 50074/809986 queries, 10828782 pairs scored so far
+[  133.6s] [India] 100256/809986 queries, 13525620 pairs scored so far
+[  161.9s] [India] 150414/809986 queries, 16215982 pairs scored so far
+[  187.1s] [India] 200630/809986 queries, 18892180 pairs scored so far
+[  203.5s] [India] 250946/809986 queries, 21600380 pairs scored so far
+[  227.6s] [India] 301266/809986 queries, 24352722 pairs scored so far
+[  255.3s] [India] 351508/809986 queries, 27058955 pairs scored so far
+[  277.4s] [India] 401725/809986 queries, 29722781 pairs scored so far
+[  305.9s] [India] 451890/809986 queries, 32349201 pairs scored so far
+[  331.7s] [India] 502060/809986 queries, 35000382 pairs scored so far
+[  353.2s] [India] 552192/809986 queries, 37678800 pairs scored so far
+[  382.6s] [India] 602346/809986 queries, 40316128 pairs scored so far
+[  402.9s] [India] 652668/809986 queries, 43088030 pairs scored so far
+[  422.6s] [India] 702925/809986 queries, 45852575 pairs scored so far
+[  447.7s] [India] 753042/809986 queries, 48517881 pairs scored so far
+[  471.5s] [India] 803229/809986 queries, 51183750 pairs scored so far
+[  471.5s] [India] done
+[  513.8s] [US] 50016/663106 queries, 54301887 pairs scored so far
+[  551.1s] [US] 100178/663106 queries, 57101137 pairs scored so far
+[  583.8s] [US] 150328/663106 queries, 59895406 pairs scored so far
+[  611.9s] [US] 200669/663106 queries, 62704717 pairs scored so far
+[  642.4s] [US] 250688/663106 queries, 65491021 pairs scored so far
+[  677.0s] [US] 300743/663106 queries, 68277189 pairs scored so far
+[  710.6s] [US] 350856/663106 queries, 71044726 pairs scored so far
+[  748.0s] [US] 400881/663106 queries, 73820552 pairs scored so far
+[  774.1s] [US] 450939/663106 queries, 76601013 pairs scored so far
+[  809.0s] [US] 501102/663106 queries, 79398541 pairs scored so far
+[  841.2s] [US] 551153/663106 queries, 82167147 pairs scored so far
+[  860.9s] [US] 601291/663106 queries, 84958037 pairs scored so far
+[  889.8s] [US] 651458/663106 queries, 87759288 pairs scored so far
+[  892.5s] [US] done
+[  894.0s] COMPLETE: 1732544 S1 entities, 88402856 pairs -> ..\..\output

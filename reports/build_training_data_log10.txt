@@ -1,0 +1,226 @@
+[traindata] 40000 val + 40000 train_pool = 80000 S1 entities
+[traindata] processing countries: ['US']
+[traindata] feature computation parallelized across 6 worker processes (pool opened per-country, not for the whole run)
+[traindata] building index for country='US': 6186873 records
+[blocking] country='US': 6186873 records > max_shard_docs, splitting into 2 shards
+[blocking] country='US': shard 1/2 (3093436 records)
+    [index] normalize names+addresses: 32.1s
+    [index] build exact-name index: 3.4s
+    [index] fit TF-IDF vocab on 200000 sample: 7.3s
+    [index]   transform chunk 200000/3093436
+    [index]   transform chunk 400000/3093436
+    [index]   transform chunk 600000/3093436
+    [index]   transform chunk 800000/3093436
+    [index]   transform chunk 1000000/3093436
+    [index]   transform chunk 1200000/3093436
+    [index]   transform chunk 1400000/3093436
+    [index]   transform chunk 1600000/3093436
+    [index]   transform chunk 1800000/3093436
+    [index]   transform chunk 2000000/3093436
+    [index]   transform chunk 2200000/3093436
+    [index]   transform chunk 2400000/3093436
+    [index]   transform chunk 2600000/3093436
+    [index]   transform chunk 2800000/3093436
+    [index]   transform chunk 3000000/3093436
+    [index]   transform chunk 3093436/3093436
+    [index] transform 3093436 docs -> 118327584 nnz: 107.7s
+    [index] build n-gram inverted index (posting lists); 98547/105242 cols probeable: 4.2s
+    [index] build digit-token index: 9.5s
+    [candgen] 4798/47982 queries (19.9s for last 4798)
+    [candgen] 9596/47982 queries (19.7s for last 4798)
+    [candgen] 14394/47982 queries (19.5s for last 4798)
+    [candgen] 19192/47982 queries (19.4s for last 4798)
+    [candgen] 23990/47982 queries (19.8s for last 4798)
+    [candgen] 28788/47982 queries (19.9s for last 4798)
+    [candgen] 33586/47982 queries (19.3s for last 4798)
+    [candgen] 38384/47982 queries (19.6s for last 4798)
+    [candgen] 43182/47982 queries (19.6s for last 4798)
+    [candgen] 47980/47982 queries (19.2s for last 4798)
+[blocking] country='US': shard 2/2 (3093437 records)
+    [index] normalize names+addresses: 33.8s
+    [index] build exact-name index: 3.5s
+    [index] fit TF-IDF vocab on 200000 sample: 7.3s
+    [index]   transform chunk 200000/3093437
+    [index]   transform chunk 400000/3093437
+    [index]   transform chunk 600000/3093437
+    [index]   transform chunk 800000/3093437
+    [index]   transform chunk 1000000/3093437
+    [index]   transform chunk 1200000/3093437
+    [index]   transform chunk 1400000/3093437
+    [index]   transform chunk 1600000/3093437
+    [index]   transform chunk 1800000/3093437
+    [index]   transform chunk 2000000/3093437
+    [index]   transform chunk 2200000/3093437
+    [index]   transform chunk 2400000/3093437
+    [index]   transform chunk 2600000/3093437
+    [index]   transform chunk 2800000/3093437
+    [index]   transform chunk 3000000/3093437
+    [index]   transform chunk 3093437/3093437
+    [index] transform 3093437 docs -> 121001249 nnz: 108.9s
+    [index] build n-gram inverted index (posting lists); 100769/107661 cols probeable: 4.2s
+    [index] build digit-token index: 10.0s
+    [candgen] 4798/47982 queries (19.9s for last 4798)
+    [candgen] 9596/47982 queries (19.8s for last 4798)
+    [candgen] 14394/47982 queries (19.8s for last 4798)
+    [candgen] 19192/47982 queries (19.5s for last 4798)
+    [candgen] 23990/47982 queries (19.8s for last 4798)
+    [candgen] 28788/47982 queries (20.1s for last 4798)
+    [candgen] 33586/47982 queries (19.4s for last 4798)
+    [candgen] 38384/47982 queries (19.9s for last 4798)
+    [candgen] 43182/47982 queries (20.2s for last 4798)
+    [candgen] 47980/47982 queries (19.4s for last 4798)
+[traindata] country='US': 47982 S1 queries -> candidates built
+[traindata] country='US': feature-computation pool opened (6 workers)
+    [features] batch of 20039 pairs across 6 chunks: 4.27s (0.213ms/pair)
+    [features] batch of 20028 pairs across 6 chunks: 1.05s (0.053ms/pair)
+    [features] batch of 20016 pairs across 6 chunks: 1.18s (0.059ms/pair)
+    [features] batch of 20009 pairs across 6 chunks: 1.06s (0.053ms/pair)
+    [features] batch of 20022 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20002 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20043 pairs across 6 chunks: 1.01s (0.051ms/pair)
+    [features] batch of 20004 pairs across 6 chunks: 1.02s (0.051ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0007.parquet (total so far: 150000)
+    [features] batch of 20022 pairs across 6 chunks: 0.98s (0.049ms/pair)
+    [features] batch of 20004 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20023 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20017 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20004 pairs across 6 chunks: 1.06s (0.053ms/pair)
+    [features] batch of 20046 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20006 pairs across 6 chunks: 1.22s (0.061ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0008.parquet (total so far: 300000)
+    [features] batch of 20031 pairs across 6 chunks: 0.91s (0.046ms/pair)
+    [features] batch of 20048 pairs across 6 chunks: 1.01s (0.051ms/pair)
+    [features] batch of 20050 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20049 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20013 pairs across 6 chunks: 1.09s (0.054ms/pair)
+    [features] batch of 20001 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20026 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20052 pairs across 6 chunks: 1.01s (0.050ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0009.parquet (total so far: 450000)
+    [features] batch of 20020 pairs across 6 chunks: 0.93s (0.046ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20026 pairs across 6 chunks: 1.01s (0.051ms/pair)
+    [features] batch of 20024 pairs across 6 chunks: 1.20s (0.060ms/pair)
+    [features] batch of 20000 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20011 pairs across 6 chunks: 1.06s (0.053ms/pair)
+    [features] batch of 20030 pairs across 6 chunks: 1.00s (0.050ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0010.parquet (total so far: 600000)
+    [features] batch of 20012 pairs across 6 chunks: 0.91s (0.046ms/pair)
+    [features] batch of 20008 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20048 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20041 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20032 pairs across 6 chunks: 1.05s (0.053ms/pair)
+    [features] batch of 20013 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20035 pairs across 6 chunks: 1.10s (0.055ms/pair)
+    [features] batch of 20043 pairs across 6 chunks: 1.16s (0.058ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0011.parquet (total so far: 750000)
+    [features] batch of 20032 pairs across 6 chunks: 1.13s (0.056ms/pair)
+    [features] batch of 20038 pairs across 6 chunks: 1.18s (0.059ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.17s (0.058ms/pair)
+    [features] batch of 20019 pairs across 6 chunks: 1.16s (0.058ms/pair)
+    [features] batch of 20033 pairs across 6 chunks: 1.18s (0.059ms/pair)
+    [features] batch of 20034 pairs across 6 chunks: 1.15s (0.058ms/pair)
+    [features] batch of 20027 pairs across 6 chunks: 1.19s (0.060ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0012.parquet (total so far: 900000)
+    [features] batch of 20019 pairs across 6 chunks: 0.93s (0.046ms/pair)
+    [features] batch of 20052 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20025 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.10s (0.055ms/pair)
+    [features] batch of 20015 pairs across 6 chunks: 1.15s (0.058ms/pair)
+    [features] batch of 20012 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20032 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20025 pairs across 6 chunks: 1.04s (0.052ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0013.parquet (total so far: 1050000)
+    [features] batch of 20003 pairs across 6 chunks: 0.92s (0.046ms/pair)
+    [features] batch of 20040 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20053 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20041 pairs across 6 chunks: 0.99s (0.050ms/pair)
+    [features] batch of 20023 pairs across 6 chunks: 1.06s (0.053ms/pair)
+    [features] batch of 20036 pairs across 6 chunks: 0.99s (0.050ms/pair)
+    [features] batch of 20026 pairs across 6 chunks: 1.05s (0.052ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0014.parquet (total so far: 1200000)
+    [features] batch of 20046 pairs across 6 chunks: 1.15s (0.057ms/pair)
+    [features] batch of 20029 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20013 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20010 pairs across 6 chunks: 1.05s (0.052ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.08s (0.054ms/pair)
+    [features] batch of 20003 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20030 pairs across 6 chunks: 1.07s (0.053ms/pair)
+    [features] batch of 20021 pairs across 6 chunks: 0.99s (0.049ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0015.parquet (total so far: 1350000)
+    [features] batch of 20000 pairs across 6 chunks: 0.93s (0.046ms/pair)
+    [features] batch of 20012 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20021 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20046 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20016 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20000 pairs across 6 chunks: 1.17s (0.058ms/pair)
+    [features] batch of 20043 pairs across 6 chunks: 1.03s (0.052ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0016.parquet (total so far: 1500000)
+    [features] batch of 20027 pairs across 6 chunks: 1.09s (0.054ms/pair)
+    [features] batch of 20043 pairs across 6 chunks: 1.01s (0.051ms/pair)
+    [features] batch of 20046 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20028 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20042 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20026 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20042 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20049 pairs across 6 chunks: 1.01s (0.051ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0017.parquet (total so far: 1650000)
+    [features] batch of 20035 pairs across 6 chunks: 0.94s (0.047ms/pair)
+    [features] batch of 20002 pairs across 6 chunks: 1.22s (0.061ms/pair)
+    [features] batch of 20051 pairs across 6 chunks: 1.12s (0.056ms/pair)
+    [features] batch of 20002 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20057 pairs across 6 chunks: 1.08s (0.054ms/pair)
+    [features] batch of 20014 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20048 pairs across 6 chunks: 1.06s (0.053ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0018.parquet (total so far: 1800000)
+    [features] batch of 20034 pairs across 6 chunks: 0.93s (0.047ms/pair)
+    [features] batch of 20039 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20050 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20008 pairs across 6 chunks: 1.00s (0.050ms/pair)
+    [features] batch of 20025 pairs across 6 chunks: 1.07s (0.053ms/pair)
+    [features] batch of 20049 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20042 pairs across 6 chunks: 1.09s (0.054ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.13s (0.056ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0019.parquet (total so far: 1950000)
+    [features] batch of 20043 pairs across 6 chunks: 0.94s (0.047ms/pair)
+    [features] batch of 20019 pairs across 6 chunks: 1.07s (0.054ms/pair)
+    [features] batch of 20010 pairs across 6 chunks: 1.05s (0.052ms/pair)
+    [features] batch of 20009 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20014 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20048 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20008 pairs across 6 chunks: 1.08s (0.054ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0020.parquet (total so far: 2100000)
+    [features] batch of 20016 pairs across 6 chunks: 0.92s (0.046ms/pair)
+    [features] batch of 20025 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20047 pairs across 6 chunks: 1.08s (0.054ms/pair)
+    [features] batch of 20049 pairs across 6 chunks: 1.15s (0.058ms/pair)
+    [features] batch of 20000 pairs across 6 chunks: 1.05s (0.052ms/pair)
+    [features] batch of 20044 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20006 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20026 pairs across 6 chunks: 1.02s (0.051ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0021.parquet (total so far: 2250000)
+    [features] batch of 20000 pairs across 6 chunks: 0.91s (0.046ms/pair)
+    [features] batch of 20036 pairs across 6 chunks: 1.05s (0.053ms/pair)
+    [features] batch of 20015 pairs across 6 chunks: 1.01s (0.051ms/pair)
+    [features] batch of 20029 pairs across 6 chunks: 1.06s (0.053ms/pair)
+    [features] batch of 20030 pairs across 6 chunks: 1.34s (0.067ms/pair)
+    [features] batch of 20032 pairs across 6 chunks: 1.03s (0.052ms/pair)
+    [features] batch of 20040 pairs across 6 chunks: 1.05s (0.052ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0022.parquet (total so far: 2400000)
+    [features] batch of 20048 pairs across 6 chunks: 0.99s (0.049ms/pair)
+    [features] batch of 20034 pairs across 6 chunks: 1.03s (0.051ms/pair)
+    [features] batch of 20017 pairs across 6 chunks: 1.10s (0.055ms/pair)
+    [features] batch of 20010 pairs across 6 chunks: 1.12s (0.056ms/pair)
+    [features] batch of 20049 pairs across 6 chunks: 1.01s (0.050ms/pair)
+    [features] batch of 20043 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20020 pairs across 6 chunks: 1.02s (0.051ms/pair)
+    [features] batch of 20034 pairs across 6 chunks: 1.02s (0.051ms/pair)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0023.parquet (total so far: 2550000)
+    [features] batch of 20040 pairs across 6 chunks: 0.94s (0.047ms/pair)
+    [features] batch of 20004 pairs across 6 chunks: 1.04s (0.052ms/pair)
+    [features] batch of 20024 pairs across 6 chunks: 0.99s (0.049ms/pair)
+    [features] batch of 13210 pairs across 6 chunks: 0.76s (0.058ms/pair)
+[traindata] country='US': candidate-level positive recall = 117800/166043 (70.9%)
+[traindata] country='US' done, running total rows = 2636831 (elapsed 922.2s)
+[traindata] flushed 86831 rows -> artifacts\training_data\pairs\part_0024.parquet (total so far: 2636831)
+[traindata] COMPLETE: 2636831 total rows, 117800 positive, in artifacts\training_data\pairs

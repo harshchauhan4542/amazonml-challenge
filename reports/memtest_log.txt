@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "C:\Users\Dell\AppData\Local\Temp\generate_submission_test.py", line 28, in <module>
+    from src.blocking.candidate_generation import CandidateStats, build_or_load_index, generate_candidates_for_partition  # noqa: E402
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ModuleNotFoundError: No module named 'src'

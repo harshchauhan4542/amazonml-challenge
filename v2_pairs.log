@@ -1,0 +1,7 @@
+[     6s] indexes ready
+[    74s] train/India: 19900 entities
+[   206s] train/US: 30100 entities
+[   215s] train: 3827406 pairs, 166286 positives, 50000 entities, blocking recall 0.9625
+[   261s] val/India: 8032 entities
+[   325s] val/US: 11968 entities
+[   327s] val: 1531124 pairs, 66683 positives, 20000 entities, blocking recall 0.9626

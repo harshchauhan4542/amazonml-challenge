@@ -1,0 +1,61 @@
+[eval] s1=3000 s23=4000000 (load took 9.3s)
+[blocking] building index for country='US': 2000000 records
+    [index] normalize names+addresses: 20.9s
+    [index] build exact-name index: 1.9s
+    [index] fit TF-IDF vocab on 200000 sample: 7.5s
+    [index]   transform chunk 200000/2000000
+    [index]   transform chunk 400000/2000000
+    [index]   transform chunk 600000/2000000
+    [index]   transform chunk 800000/2000000
+    [index]   transform chunk 1000000/2000000
+    [index]   transform chunk 1200000/2000000
+    [index]   transform chunk 1400000/2000000
+    [index]   transform chunk 1600000/2000000
+    [index]   transform chunk 1800000/2000000
+    [index]   transform chunk 2000000/2000000
+    [index] transform 2000000 docs -> 76593307 nnz: 70.3s
+    [index] build digit-token index: 4.9s
+    [candgen] query chunk 1/4 (500 rows vs 2000000 index docs): matmul 13.8s, nnz=110342354
+    [candgen] query chunk 2/4 (500 rows vs 2000000 index docs): matmul 13.7s, nnz=110109160
+    [candgen] query chunk 3/4 (500 rows vs 2000000 index docs): matmul 13.8s, nnz=111284154
+    [candgen] query chunk 4/4 (284 rows vs 2000000 index docs): matmul 9.4s, nnz=63903905
+[blocking] country='US': 1784 S1 queries processed
+[blocking] building index for country='India': 2000000 records
+    [index] normalize names+addresses: 39.0s
+    [index] build exact-name index: 1.6s
+    [index] fit TF-IDF vocab on 200000 sample: 6.0s
+    [index]   transform chunk 200000/2000000
+    [index]   transform chunk 400000/2000000
+    [index]   transform chunk 600000/2000000
+    [index]   transform chunk 800000/2000000
+    [index]   transform chunk 1000000/2000000
+    [index]   transform chunk 1200000/2000000
+    [index]   transform chunk 1400000/2000000
+    [index]   transform chunk 1600000/2000000
+    [index]   transform chunk 1800000/2000000
+    [index]   transform chunk 2000000/2000000
+    [index] transform 2000000 docs -> 56224799 nnz: 56.6s
+    [index] build digit-token index: 6.8s
+    [candgen] query chunk 1/3 (500 rows vs 2000000 index docs): matmul 9.2s, nnz=66869215
+    [candgen] query chunk 2/3 (500 rows vs 2000000 index docs): matmul 9.2s, nnz=66860967
+    [candgen] query chunk 3/3 (216 rows vs 2000000 index docs): matmul 5.0s, nnz=28854410
+[blocking] country='India': 1216 S1 queries processed
+[eval] candidate generation took 433.5s for 3000 S1 entities
+{
+  "tag": "val_probe_2M_v7",
+  "n_s1_queries": 3000,
+  "n_s1_with_true_matches": 2845,
+  "edge_recall": 0.2966,
+  "entity_full_recall_pct": 2.988,
+  "avg_candidates_per_entity": 26.19,
+  "median_candidates_per_entity": 30.0,
+  "p95_candidates_per_entity": 30.0,
+  "max_candidates_per_entity": 30,
+  "channel_a_hit_rate_pct": 70.7,
+  "channel_b_hit_rate_pct": 92.633,
+  "channel_c_hit_rate_pct": 71.533,
+  "avg_candidates_before_cap": 977.95,
+  "generation_time_sec": 433.5,
+  "generation_time_per_1k_s1": 144.51
+}
+[eval] wrote D:\Placement Prep\Amazon\reports\val_probe_2M_v7.json

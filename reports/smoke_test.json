@@ -1,0 +1,17 @@
+{
+  "tag": "smoke_test",
+  "n_s1_queries": 500,
+  "n_s1_with_true_matches": 469,
+  "edge_recall": 0.0022,
+  "entity_full_recall_pct": 0.0,
+  "avg_candidates_per_entity": 20.17,
+  "median_candidates_per_entity": 17.0,
+  "p95_candidates_per_entity": 30.0,
+  "max_candidates_per_entity": 30,
+  "channel_a_hit_rate_pct": 9.8,
+  "channel_b_hit_rate_pct": 100.0,
+  "channel_c_hit_rate_pct": 60.2,
+  "avg_candidates_before_cap": 26.32,
+  "generation_time_sec": 0.8,
+  "generation_time_per_1k_s1": 1.56
+}

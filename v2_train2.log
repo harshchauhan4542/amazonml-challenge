@@ -1,0 +1,36 @@
+[     2s] train (3827406, 73), val (1531124, 73)
+[   319s] stage 1: 5-fold CV macro F0.5 0.9583 (0.7000000000000002, 0.8, 0.7000000000000002), rounds 600
+[   555s] stage-2 features built
+[   636s] stage 2 lgb: 5-fold CV macro F0.5 0.9594 (0.5500000000000002, 0.8, 0.5500000000000002), rounds 115
+[   900s] stage 2 lgb_extra: 5-fold CV macro F0.5 0.9591 (0.6000000000000002, 0.8, 0.6000000000000002), rounds 330
+[   918s] stage 2 ensemble (isotonic avg): 5-fold CV macro F0.5 0.9605 (0.6000000000000002, 0.7, 0.6000000000000002)
+[   951s] chosen: ensemble lgb+lgb_extra; CV macro F0.5 0.9605; rule (0.6000000000000002, 0.7, 0.6000000000000002)
+[  1033s] HOLDOUT (20,000 untouched val entities): macro F0.5 0.9618  (blocking ceiling 0.9852)
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\harsh\Amazon\code\business_entity_resolution\src\v2\train2.py", line 130, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\harsh\Amazon\code\business_entity_resolution\src\v2\train2.py", line 121, in main
+    (MODELS / "final.json").write_text(json.dumps({
+                                       ~~~~~~~~~~^^
+        "stage1_features": feats, "stage2_extra": GROUP_FEATURES + CONTEXT_FEATURES, "members": members,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "ensemble": use_ens, "rule": list(rule), "cv_f05": cv_f, "holdout_f05": hold, "holdout_ceiling": ceil,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        "stage1_cv_f05": f1[0], "stage2_cv": {k: v[0] for k, v in scores.items()}, "ensemble_cv": fe[0],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    }, indent=1))
+    ^^^^^^^^^^^^
+  File "C:\Python313\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ~~~~~~^^^^^
+  File "C:\Python313\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+  File "C:\Python313\Lib\json\encoder.py", line 261, in iterencode
+    return _iterencode(o, 0)
+  File "C:\Python313\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+                    f'is not JSON serializable')
+TypeError: Object of type bool is not JSON serializable

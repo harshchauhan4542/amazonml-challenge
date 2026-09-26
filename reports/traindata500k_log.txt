@@ -1,0 +1,47 @@
+[traindata] 40000 val + 249999 train_pool = 289999 S1 entities
+[traindata] building index for country='US': 500000 records
+    [index] normalize names+addresses: 5.5s
+    [index] build exact-name index: 1.0s
+    [index] fit TF-IDF vocab on 200000 sample: 8.0s
+    [index]   transform chunk 200000/500000
+    [index]   transform chunk 400000/500000
+    [index]   transform chunk 500000/500000
+    [index] transform 500000 docs -> 19160812 nnz: 18.9s
+    [index] build n-gram inverted index (posting lists); 104124/105406 cols probeable: 0.5s
+    [index] build digit-token index: 1.8s
+    [candgen] 100/1000 queries (0.3s for last 100)
+    [candgen] 200/1000 queries (0.4s for last 100)
+    [candgen] 300/1000 queries (0.5s for last 100)
+    [candgen] 400/1000 queries (0.4s for last 100)
+    [candgen] 500/1000 queries (0.4s for last 100)
+    [candgen] 600/1000 queries (0.4s for last 100)
+    [candgen] 700/1000 queries (0.4s for last 100)
+    [candgen] 800/1000 queries (0.3s for last 100)
+    [candgen] 900/1000 queries (0.4s for last 100)
+[traindata] country='US': 1000 S1 queries -> candidates built
+[traindata] country='US': candidate-level positive recall = 259/3434 (7.5%)
+[traindata] country='US' done, running total rows = 45331 (elapsed 48.3s)
+[traindata] building index for country='India': 500000 records
+    [index] normalize names+addresses: 10.3s
+    [index] build exact-name index: 0.3s
+    [index] fit TF-IDF vocab on 200000 sample: 6.9s
+    [index]   transform chunk 200000/500000
+    [index]   transform chunk 400000/500000
+    [index]   transform chunk 500000/500000
+    [index] transform 500000 docs -> 14093811 nnz: 15.4s
+    [index] build n-gram inverted index (posting lists); 89240/90320 cols probeable: 0.3s
+    [index] build digit-token index: 2.2s
+    [candgen] 100/1000 queries (0.3s for last 100)
+    [candgen] 200/1000 queries (0.3s for last 100)
+    [candgen] 300/1000 queries (0.3s for last 100)
+    [candgen] 400/1000 queries (0.3s for last 100)
+    [candgen] 500/1000 queries (0.3s for last 100)
+    [candgen] 600/1000 queries (0.4s for last 100)
+    [candgen] 700/1000 queries (0.3s for last 100)
+    [candgen] 800/1000 queries (0.3s for last 100)
+    [candgen] 900/1000 queries (0.4s for last 100)
+[traindata] country='India': 1000 S1 queries -> candidates built
+[traindata] country='India': candidate-level positive recall = 293/3549 (8.3%)
+[traindata] country='India' done, running total rows = 76733 (elapsed 95.5s)
+[traindata] flushed 76733 rows -> artifacts\training_data\probe500k2\part_0000.parquet (total so far: 76733)
+[traindata] COMPLETE: 76733 total rows, 552 positive, in artifacts\training_data\probe500k2

@@ -1,0 +1,5 @@
+[eval] s1=3000 s23=4000000 (load took 2.8s)
+[blocking] building index for country='US': 2000000 records
+    [index] normalize names+addresses: 22.5s
+    [index] build exact-name index: 1.8s
+    [index] fit TF-IDF vocab on 200000 sample: 8.2s

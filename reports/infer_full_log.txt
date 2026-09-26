@@ -1,0 +1,26 @@
+[infer] using threshold=0.955
+[infer] processing countries: ['US', 'India', 'France']
+[infer] country='US': 663106 S1 queries against 3817031 S2/S3 records
+[blocking] country='US': 3817031 records > max_shard_docs, splitting into 2 shards
+[blocking] country='US': shard 1/2 (1908515 records)
+    [index] normalize names+addresses: 20.4s
+    [index] build exact-name index: 1.7s
+    [index] fit TF-IDF vocab on 200000 sample: 7.4s
+    [index]   transform chunk 200000/1908515
+    [index]   transform chunk 400000/1908515
+    [index]   transform chunk 600000/1908515
+    [index]   transform chunk 800000/1908515
+    [index]   transform chunk 1000000/1908515
+    [index]   transform chunk 1200000/1908515
+    [index]   transform chunk 1400000/1908515
+    [index]   transform chunk 1600000/1908515
+    [index]   transform chunk 1800000/1908515
+    [index]   transform chunk 1908515/1908515
+    [index] transform 1908515 docs -> 73190417 nnz: 68.3s
+    [index] build n-gram inverted index (posting lists); 97990/102898 cols probeable: 2.3s
+    [index] build digit-token index: 4.9s
+[blocking] cached index to artifacts\index_cache_test\index_US_shard0of2_1908515.pkl in 12.4s
+    [candgen] 66310/663106 queries (230.6s for last 66310)
+    [candgen] 132620/663106 queries (231.2s for last 66310)
+    [candgen] 198930/663106 queries (231.8s for last 66310)
+    [candgen] 265240/663106 queries (236.8s for last 66310)

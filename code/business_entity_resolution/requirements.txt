@@ -1,0 +1,11 @@
+# Pinned to the exact versions this pipeline was built and validated against.
+# Everything else imported in src/ (argparse, collections, concurrent.futures,
+# dataclasses, gc, json, os, pathlib, pickle, re, subprocess, sys, time,
+# typing, unicodedata) is Python 3.13 standard library — no separate install needed.
+
+numpy==2.2.0
+pandas==2.2.3
+polars==1.44.2
+scikit-learn==1.6.1
+lightgbm==4.7.0
+scipy==1.15.2

@@ -1,0 +1,654 @@
+{
+  "train_source1": {
+    "tag": "train_source1",
+    "path": "..\\..\\dataset\\train\\train_source1.tsv",
+    "n_rows": 2206821,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 0,
+    "empty_business_name": 0,
+    "empty_business_address": 0,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 0.0,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 24.03,
+      "median": 24.0,
+      "p95": 37.0,
+      "max": 105,
+      "min": 3
+    },
+    "addr_len_stats": {
+      "mean": 52.07,
+      "median": 41.0,
+      "p95": 103.0,
+      "max": 256,
+      "min": 11
+    },
+    "country_value_counts_top10": {
+      "US": 1323633,
+      "India": 883188
+    },
+    "n_distinct_countries": 2,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {},
+    "pct_names_with_digit": 1.625,
+    "pct_names_with_url_pattern": 0.0,
+    "pct_names_with_ampersand": 5.058,
+    "pct_names_with_legal_suffix": 62.665,
+    "example_rows": [
+      {
+        "entity_id": "S1-214435868",
+        "business_name": "Meek Principal",
+        "business_address": "Fort Recovery, OH, 2620 Sawmill Road",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-522572257",
+        "business_name": "Family Charities II",
+        "business_address": "2819 Sanctuary Cove, Katy, TX",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-998727651",
+        "business_name": "Global Complete Vendome LLC",
+        "business_address": "3106 London Lane, Missouri City, TX",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-431969295",
+        "business_name": "Taylor Battery Holdings",
+        "business_address": "3142 Village Pine Cove, West Valley City, UT",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-825177873",
+        "business_name": "Complete Premier Tbk",
+        "business_address": "25622 6, Nappanee, IN",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-461666539",
+        "business_name": "Johns Viking",
+        "business_address": "23213 Plantation Drive, Atlanta, GA",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-861026301",
+        "business_name": "Maa Security Private Limited",
+        "business_address": "Kh No-436/437, Khushal Park Main Road, Ghaziabad, Uttar Pradesh",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-770649493",
+        "business_name": "Platinum Star Aspac LLC",
+        "business_address": "3100 Seminole Loop, Crossville, TN",
+        "country": "US"
+      }
+    ]
+  },
+  "train_source2": {
+    "tag": "train_source2",
+    "path": "..\\..\\dataset\\train\\train_source2.tsv",
+    "n_rows": 5034616,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 25891,
+    "empty_business_name": 0,
+    "empty_business_address": 168967,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 3.3561,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 25.1,
+      "median": 25.0,
+      "p95": 40.0,
+      "max": 104,
+      "min": 2
+    },
+    "addr_len_stats": {
+      "mean": 46.23,
+      "median": 37.0,
+      "p95": 96.0,
+      "max": 249,
+      "min": 0
+    },
+    "country_value_counts_top10": {
+      "US": 3016817,
+      "India": 2017799
+    },
+    "n_distinct_countries": 2,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {
+      "latin_extended": 5.623,
+      "devanagari": 5.313,
+      "tamil": 0.658,
+      "bengali": 0.655,
+      "kannada": 0.73,
+      "telugu": 0.763,
+      "malayalam": 0.408,
+      "oriya": 0.142,
+      "gurmukhi": 0.138,
+      "gujarati": 0.632
+    },
+    "pct_names_with_digit": 5.012,
+    "pct_names_with_url_pattern": 3.96,
+    "pct_names_with_ampersand": 4.235,
+    "pct_names_with_legal_suffix": 48.563,
+    "example_rows": [
+      {
+        "entity_id": "S2-153809211",
+        "business_name": "Royal Safe Paceline Inc",
+        "business_address": "HOMELAND AVE, NULL, NORMAN, OK",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-860628396",
+        "business_name": "Heritage Éducation Products",
+        "business_address": "7582 EAST POINT DOUGLAS RD, COTTAGE GROVE, MN",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-214575246",
+        "business_name": "Knight Educational Society Private Limited",
+        "business_address": "Karnataka, 50 , KNO 499/499, BCMC HBCS, RAGHUVANAHALLI, BANGALORE SOUTH",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-300083710",
+        "business_name": "HART VALLEY LÍBERTY CENTER",
+        "business_address": "FOURTEENTH STREET, SAN BERNARDINO TOOWNSHIP, CA",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-281128880",
+        "business_name": "Rainbow Partners Center",
+        "business_address": "Gujarat, 401-402, SHREEYA ATLANTA, NR SAHJANAND BUNGLOW, AHMADABAD CITY",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-133443825",
+        "business_name": "ईस्ट डेवलपर्स प्राइवेट लिमिटेड",
+        "business_address": "BHAGAT HOUSE, JOGESHWARI EAST, MUMBAI, Maharashtra",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-439817997",
+        "business_name": "PC Green, Critsba, O.D., P.C.",
+        "business_address": "86 Searcy Lane, STALEY, NC",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-892103403",
+        "business_name": "tharpglobal.com",
+        "business_address": "MANCHESTER, TN, 437 WOODROW ST",
+        "country": "US"
+      }
+    ]
+  },
+  "train_source3": {
+    "tag": "train_source3",
+    "path": "..\\..\\dataset\\train\\train_source3.tsv",
+    "n_rows": 5285603,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 18881,
+    "empty_business_name": 0,
+    "empty_business_address": 175916,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 3.3282,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 25.2,
+      "median": 25.0,
+      "p95": 42.0,
+      "max": 123,
+      "min": 2
+    },
+    "addr_len_stats": {
+      "mean": 46.71,
+      "median": 42.0,
+      "p95": 91.0,
+      "max": 240,
+      "min": 0
+    },
+    "country_value_counts_top10": {
+      "US": 3170056,
+      "India": 2115547
+    },
+    "n_distinct_countries": 2,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {
+      "latin_extended": 6.28,
+      "devanagari": 2.973,
+      "tamil": 0.413,
+      "gujarati": 0.358,
+      "kannada": 0.41,
+      "telugu": 0.417,
+      "bengali": 0.362,
+      "oriya": 0.088,
+      "malayalam": 0.202,
+      "gurmukhi": 0.07
+    },
+    "pct_names_with_digit": 5.087,
+    "pct_names_with_url_pattern": 4.093,
+    "pct_names_with_ampersand": 4.145,
+    "pct_names_with_legal_suffix": 50.798,
+    "example_rows": [
+      {
+        "entity_id": "S3-353598503",
+        "business_name": "Prairie  Futurecorp Inc",
+        "business_address": "5402 Alexander Hill Road, Washington, Indiana",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-113330256",
+        "business_name": "Associates + Co Care Ltd",
+        "business_address": "Plot No. 23, S.v .Co.Operative Industrial Estates, Balanagar, Hyderabad, TG",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-518854530",
+        "business_name": "Pediatric Dentistry Group Of  Pittsburg",
+        "business_address": "2254, Pittsburg, Texas",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-719640223",
+        "business_name": "Flexible  Consultancy Private (Limited)",
+        "business_address": "44, Girwa, राजस्थान",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-995424349",
+        "business_name": "राम प्रोडक्ट्स प्राइवेट लिमिटेड",
+        "business_address": "Rajendra Nagar Rafi Nagar Mankapur, Gonda, UP",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-544234820",
+        "business_name": "Behavioral Health  Group of Syracuse",
+        "business_address": "300 Audubon Pkwy, # Unit 76, Syracuse, New York",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-200923495",
+        "business_name": "Deltamira",
+        "business_address": "Plot No. 2667/10569, Khata No. 3470/4044, Dhenkanal Town, Dhenkanal, Orissa",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-824378738",
+        "business_name": "Lorrin  Germain Services",
+        "business_address": "5534 Fairoaks Dr, Salt Lake City, Utah",
+        "country": "US"
+      }
+    ]
+  },
+  "test_source1": {
+    "tag": "test_source1",
+    "path": "..\\..\\dataset\\test\\test_source1.tsv",
+    "n_rows": 1732544,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 0,
+    "empty_business_name": 0,
+    "empty_business_address": 0,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 0.0,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 23.84,
+      "median": 24.0,
+      "p95": 36.0,
+      "max": 92,
+      "min": 3
+    },
+    "addr_len_stats": {
+      "mean": 57.21,
+      "median": 50.0,
+      "p95": 105.0,
+      "max": 268,
+      "min": 11
+    },
+    "country_value_counts_top10": {
+      "India": 809986,
+      "US": 663106,
+      "France": 259452
+    },
+    "n_distinct_countries": 3,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {
+      "latin_extended": 2.408
+    },
+    "pct_names_with_digit": 1.16,
+    "pct_names_with_url_pattern": 0.0,
+    "pct_names_with_ampersand": 5.078,
+    "pct_names_with_legal_suffix": 62.607,
+    "example_rows": [
+      {
+        "entity_id": "S1-516069816",
+        "business_name": "Collège Cathare",
+        "business_address": "20 Rue de Chateaudun, Tourcoing, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S1-630580376",
+        "business_name": "High Impex Private Limited",
+        "business_address": "Opp. Goyal House, Near Petrol Pump, Ajmer Road, Jaipur, Rajasthan",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-529868590",
+        "business_name": "WFR Multitrade Private Limited",
+        "business_address": "8-B, F.Floor, Pkt-1, Sukhdev Vihar, New Delhi, South Delhi, Delhi",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-452830601",
+        "business_name": "Sai Eldercare Private Limited",
+        "business_address": "12, Double Storey, New Rajinder Nagar, New Delhi, Delhi",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-217141443",
+        "business_name": "Maa International Private Limited",
+        "business_address": "Flat No. 288-Top Floor Sector-3-Pocket-1/2, Gate-3-Ph-1, Dwarka, New Delhi, South West Delhi, Delhi",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-363971649",
+        "business_name": "Uniwide Polymers Private Limited",
+        "business_address": "Near, Neeraj Nagar (Td-556), Madhya Pradesh, Khasra No. 80/2/1/1, Huzur, Bhopal",
+        "country": "India"
+      },
+      {
+        "entity_id": "S1-101355307",
+        "business_name": "Siis Gulf Interiors LLC",
+        "business_address": "4775 200, Bluffton, IN",
+        "country": "US"
+      },
+      {
+        "entity_id": "S1-279512907",
+        "business_name": "OEC Buildcon Limited",
+        "business_address": "Uttar Pradesh, Sector - 63, J - 1, Gautam Buddha Nagar, Noida",
+        "country": "India"
+      }
+    ]
+  },
+  "test_source2": {
+    "tag": "test_source2",
+    "path": "..\\..\\dataset\\test\\test_source2.tsv",
+    "n_rows": 4887273,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 22642,
+    "empty_business_name": 0,
+    "empty_business_address": 129408,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 2.6479,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 25.7,
+      "median": 25.0,
+      "p95": 42.0,
+      "max": 102,
+      "min": 2
+    },
+    "addr_len_stats": {
+      "mean": 50.41,
+      "median": 43.0,
+      "p95": 99.0,
+      "max": 269,
+      "min": 0
+    },
+    "country_value_counts_top10": {
+      "India": 2312565,
+      "US": 1871330,
+      "France": 703378
+    },
+    "n_distinct_countries": 3,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {
+      "telugu": 0.868,
+      "latin_extended": 7.635,
+      "devanagari": 6.402,
+      "malayalam": 0.477,
+      "gujarati": 0.752,
+      "kannada": 0.933,
+      "tamil": 0.84,
+      "bengali": 0.727,
+      "gurmukhi": 0.152,
+      "oriya": 0.172
+    },
+    "pct_names_with_digit": 3.948,
+    "pct_names_with_url_pattern": 3.05,
+    "pct_names_with_ampersand": 4.268,
+    "pct_names_with_legal_suffix": 48.12,
+    "example_rows": [
+      {
+        "entity_id": "S2-786196841",
+        "business_name": "Maddox, Thomas & Parker Markets Summit",
+        "business_address": "4306 31RD LN, YUMA, AZ",
+        "country": "US"
+      },
+      {
+        "entity_id": "S2-457058927",
+        "business_name": "Ratnagiri Public School Limited Services",
+        "business_address": "OFFICE 227-228, 2ND FLR, VARDHAMAN COMPLEX, THANE, महाराष्ट्र",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-56996144",
+        "business_name": "diraenterprise.com",
+        "business_address": "2/2-D, EAST AZAD NAGAR, DELHI, दिल्ली",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-162824899",
+        "business_name": "Gmk & S0ns",
+        "business_address": "H.NO 220/D BIDHAN PARK, KOLKATA, KOLKATA, West Bengal",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-356447747",
+        "business_name": "Green-Limited Partners",
+        "business_address": "UCP 008 , ROOM NO. G4, NORTH AVENUE URVASHI BENGAL AMBUJA, CITYCENTRE, DURGAPUR, পশ্চিমবঙ্গ",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-359726566",
+        "business_name": "Peuple Foyer France",
+        "business_address": "12 BIS R. DES FLEURS, CALAIS, Pas-de-Calais",
+        "country": "France"
+      },
+      {
+        "entity_id": "S2-712082724",
+        "business_name": "Sahyadree Eduservices Industries Private Limited",
+        "business_address": "DOOR NO ##556 B-613, MADHUBAN BUILDING, UPPER GOVIND NAGAR MALAD (EAST), महाराष्ट्र",
+        "country": "India"
+      },
+      {
+        "entity_id": "S2-211725757",
+        "business_name": "Anish Ltd Pvt [Healthcare]",
+        "business_address": "D/82 NO 80 FLOOR 3RD BLOCK-LU LANDMARK, NEAR NDPL OFFICE LOCAL SHOPPING CENTRE, DELHI, दिल्ली",
+        "country": "India"
+      }
+    ]
+  },
+  "test_source3": {
+    "tag": "test_source3",
+    "path": "..\\..\\dataset\\test\\test_source3.tsv",
+    "n_rows": 5082316,
+    "n_cols": 4,
+    "columns": [
+      "entity_id",
+      "business_name",
+      "business_address",
+      "country"
+    ],
+    "duplicate_entity_ids": 0,
+    "exact_duplicate_name_address_rows": 16305,
+    "empty_business_name": 0,
+    "empty_business_address": 136098,
+    "empty_country": 0,
+    "empty_business_name_pct": 0.0,
+    "empty_business_address_pct": 2.6779,
+    "empty_country_pct": 0.0,
+    "name_len_stats": {
+      "mean": 25.66,
+      "median": 25.0,
+      "p95": 42.0,
+      "max": 103,
+      "min": 2
+    },
+    "addr_len_stats": {
+      "mean": 48.74,
+      "median": 43.0,
+      "p95": 94.0,
+      "max": 267,
+      "min": 0
+    },
+    "country_value_counts_top10": {
+      "India": 2405000,
+      "US": 1945701,
+      "France": 731615
+    },
+    "n_distinct_countries": 3,
+    "sample_size_for_script_scan": 60000,
+    "script_prevalence_pct_of_sample": {
+      "tamil": 0.437,
+      "bengali": 0.358,
+      "devanagari": 3.575,
+      "latin_extended": 8.148,
+      "malayalam": 0.26,
+      "gujarati": 0.362,
+      "oriya": 0.093,
+      "kannada": 0.492,
+      "telugu": 0.552,
+      "gurmukhi": 0.088
+    },
+    "pct_names_with_digit": 3.913,
+    "pct_names_with_url_pattern": 3.287,
+    "pct_names_with_ampersand": 4.153,
+    "pct_names_with_legal_suffix": 51.388,
+    "example_rows": [
+      {
+        "entity_id": "S3-35552501",
+        "business_name": "Heritage Heritage Semiconductor Union (Holdings)",
+        "business_address": "41 Chert Street, PMB 7452, Stephens, Arkansas",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-172385158",
+        "business_name": "Hari Krishna Tech Traders Private Limited",
+        "business_address": "0979 Level 14, Shaikpet, Hyderabad, తెలంగాణ",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-796255769",
+        "business_name": "Etowah Heart Council Co",
+        "business_address": "200 9th Street, Etowah, Tennessee",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-805314124",
+        "business_name": "Shree Logistics Limited Center",
+        "business_address": "",
+        "country": "India"
+      },
+      {
+        "entity_id": "S3-598423836",
+        "business_name": "Kaja Machuso Interstate Cargo LLC",
+        "business_address": "2991 Farm To Market 1131, Vidor, Texas",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-690288997",
+        "business_name": "Pyracalodova",
+        "business_address": "Roubaix, 93 Rue de Sébastopol, Hauts-de-France",
+        "country": "France"
+      },
+      {
+        "entity_id": "S3-318761217",
+        "business_name": "Titan Corp",
+        "business_address": "5307 Cardinal Flower Cove, Spicewood, Texas",
+        "country": "US"
+      },
+      {
+        "entity_id": "S3-220170846",
+        "business_name": "Hariharpara Medical Private (Limited)",
+        "business_address": "C/o. Younus Ali Santalpara Vill Po-choa, Hariharpara, Murshidabad, WB",
+        "country": "India"
+      }
+    ]
+  },
+  "train_ground_truth": {
+    "n_rows": 2206821,
+    "n_singletons": 123247,
+    "n_singletons_pct": 5.585,
+    "n_exactly_one_match": 119157,
+    "n_multi_match": 1964417,
+    "n_multi_match_pct": 89.016,
+    "match_count_stats": {
+      "mean": 3.4613,
+      "max": 11,
+      "p95": 6.0,
+      "p99": 8.0
+    },
+    "total_match_edges": 7638365,
+    "total_s2_matches": 3693619,
+    "total_s3_matches": 3944746,
+    "rows_with_duplicate_ids_within_list": 0,
+    "duplicate_source1_id_rows": 0,
+    "match_count_distribution_top15": {
+      "0": 123247,
+      "1": 119157,
+      "2": 375212,
+      "3": 530841,
+      "4": 484115,
+      "5": 321957,
+      "6": 164868,
+      "7": 63968,
+      "8": 18680,
+      "9": 4205,
+      "10": 534,
+      "11": 37
+    }
+  }
+}

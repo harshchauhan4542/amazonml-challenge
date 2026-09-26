@@ -1,0 +1,108 @@
+[eval] s1=3000 s23=10320219 (load took 1.2s)
+[blocking] building index for country='India': 4133346 records
+    [index] normalize names+addresses: 75.7s
+    [index] build exact-name index: 3.9s
+    [index] fit TF-IDF vocab on 200000 sample: 6.1s
+    [index]   transform chunk 200000/4133346
+    [index]   transform chunk 400000/4133346
+    [index]   transform chunk 600000/4133346
+    [index]   transform chunk 800000/4133346
+    [index]   transform chunk 1000000/4133346
+    [index]   transform chunk 1200000/4133346
+    [index]   transform chunk 1400000/4133346
+    [index]   transform chunk 1600000/4133346
+    [index]   transform chunk 1800000/4133346
+    [index]   transform chunk 2000000/4133346
+    [index]   transform chunk 2200000/4133346
+    [index]   transform chunk 2400000/4133346
+    [index]   transform chunk 2600000/4133346
+    [index]   transform chunk 2800000/4133346
+    [index]   transform chunk 3000000/4133346
+    [index]   transform chunk 3200000/4133346
+    [index]   transform chunk 3400000/4133346
+    [index]   transform chunk 3600000/4133346
+    [index]   transform chunk 3800000/4133346
+    [index]   transform chunk 4000000/4133346
+    [index]   transform chunk 4133346/4133346
+    [index] transform 4133346 docs -> 120134024 nnz: 118.9s
+    [index] build n-gram inverted index (posting lists); 89431/94806 cols probeable: 3.8s
+    [index] build digit-token index: 13.7s
+    [candgen] 121/1216 queries (0.7s for last 121)
+    [candgen] 242/1216 queries (0.8s for last 121)
+    [candgen] 363/1216 queries (0.8s for last 121)
+    [candgen] 484/1216 queries (0.7s for last 121)
+    [candgen] 605/1216 queries (0.8s for last 121)
+    [candgen] 726/1216 queries (0.6s for last 121)
+    [candgen] 847/1216 queries (0.6s for last 121)
+    [candgen] 968/1216 queries (0.6s for last 121)
+    [candgen] 1089/1216 queries (0.6s for last 121)
+    [candgen] 1210/1216 queries (0.6s for last 121)
+[blocking] country='India': 1216 S1 queries processed
+[blocking] building index for country='US': 6186873 records
+    [index] normalize names+addresses: 65.9s
+    [index] build exact-name index: 6.2s
+    [index] fit TF-IDF vocab on 200000 sample: 7.3s
+    [index]   transform chunk 200000/6186873
+    [index]   transform chunk 400000/6186873
+    [index]   transform chunk 600000/6186873
+    [index]   transform chunk 800000/6186873
+    [index]   transform chunk 1000000/6186873
+    [index]   transform chunk 1200000/6186873
+    [index]   transform chunk 1400000/6186873
+    [index]   transform chunk 1600000/6186873
+    [index]   transform chunk 1800000/6186873
+    [index]   transform chunk 2000000/6186873
+    [index]   transform chunk 2200000/6186873
+    [index]   transform chunk 2400000/6186873
+    [index]   transform chunk 2600000/6186873
+    [index]   transform chunk 2800000/6186873
+    [index]   transform chunk 3000000/6186873
+    [index]   transform chunk 3200000/6186873
+    [index]   transform chunk 3400000/6186873
+    [index]   transform chunk 3600000/6186873
+    [index]   transform chunk 3800000/6186873
+    [index]   transform chunk 4000000/6186873
+    [index]   transform chunk 4200000/6186873
+    [index]   transform chunk 4400000/6186873
+    [index]   transform chunk 4600000/6186873
+    [index]   transform chunk 4800000/6186873
+    [index]   transform chunk 5000000/6186873
+    [index]   transform chunk 5200000/6186873
+    [index]   transform chunk 5400000/6186873
+    [index]   transform chunk 5600000/6186873
+    [index]   transform chunk 5800000/6186873
+    [index]   transform chunk 6000000/6186873
+    [index]   transform chunk 6186873/6186873
+    [index] transform 6186873 docs -> 239358764 nnz: 214.4s
+    [index] build n-gram inverted index (posting lists); 96685/107254 cols probeable: 9.3s
+    [index] build digit-token index: 16.9s
+    [candgen] 178/1784 queries (1.2s for last 178)
+    [candgen] 356/1784 queries (1.0s for last 178)
+    [candgen] 534/1784 queries (1.1s for last 178)
+    [candgen] 712/1784 queries (1.2s for last 178)
+    [candgen] 890/1784 queries (1.1s for last 178)
+    [candgen] 1068/1784 queries (1.3s for last 178)
+    [candgen] 1246/1784 queries (1.1s for last 178)
+    [candgen] 1424/1784 queries (1.2s for last 178)
+    [candgen] 1602/1784 queries (1.4s for last 178)
+    [candgen] 1780/1784 queries (1.2s for last 178)
+[blocking] country='US': 1784 S1 queries processed
+[eval] candidate generation took 571.5s for 3000 S1 entities
+{
+  "tag": "val_probe_full2",
+  "n_s1_queries": 3000,
+  "n_s1_with_true_matches": 2845,
+  "edge_recall": 0.5894,
+  "entity_full_recall_pct": 33.849,
+  "avg_candidates_per_entity": 26.92,
+  "median_candidates_per_entity": 30.0,
+  "p95_candidates_per_entity": 30.0,
+  "max_candidates_per_entity": 30,
+  "channel_a_hit_rate_pct": 89.633,
+  "channel_b_hit_rate_pct": 93.667,
+  "channel_c_hit_rate_pct": 71.8,
+  "avg_candidates_before_cap": 2498.07,
+  "generation_time_sec": 571.5,
+  "generation_time_per_1k_s1": 190.5
+}
+[eval] wrote D:\Placement Prep\Amazon\reports\val_probe_full2.json

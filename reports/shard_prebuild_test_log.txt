@@ -1,0 +1,61 @@
+s23 size 600000
+[infer] country='US': 500 S1 queries against 600000 S2/S3 records in 3 shard(s)
+    [index] normalize names+addresses: 2.2s
+    [index] build exact-name index: 0.1s
+    [index] fit TF-IDF vocab on 200000 sample: 7.9s
+    [index]   transform chunk 200000/200000
+    [index] transform 200000 docs -> 7719428 nnz: 7.7s
+    [index] build n-gram inverted index (posting lists); 102289/102583 cols probeable: 0.2s
+    [index] build digit-token index: 0.5s
+[blocking] cached index to D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard0of3_200000.pkl in 1.2s
+    [index] normalize names+addresses: 2.2s
+    [index] build exact-name index: 0.1s
+    [index] fit TF-IDF vocab on 200000 sample: 7.9s
+    [index]   transform chunk 200000/200000
+    [index] transform 200000 docs -> 7790091 nnz: 7.7s
+    [index] build n-gram inverted index (posting lists); 104418/104720 cols probeable: 0.2s
+    [index] build digit-token index: 0.6s
+[blocking] cached index to D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard1of3_200000.pkl in 1.2s
+    [index] normalize names+addresses: 2.3s
+    [index] build exact-name index: 0.2s
+    [index] fit TF-IDF vocab on 200000 sample: 8.0s
+    [index]   transform chunk 200000/200000
+    [index] transform 200000 docs -> 7885330 nnz: 7.9s
+    [index] build n-gram inverted index (posting lists); 104825/105128 cols probeable: 0.2s
+    [index] build digit-token index: 0.5s
+[blocking] cached index to D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard2of3_200000.pkl in 1.4s
+[blocking] loading cached index from D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard0of3_200000.pkl
+[blocking] loaded cached index (200000 docs) in 0.5s
+    [candgen] 50/500 queries (0.2s for last 50)
+    [candgen] 100/500 queries (0.2s for last 50)
+    [candgen] 150/500 queries (0.2s for last 50)
+    [candgen] 200/500 queries (0.2s for last 50)
+    [candgen] 250/500 queries (0.2s for last 50)
+    [candgen] 300/500 queries (0.2s for last 50)
+    [candgen] 350/500 queries (0.2s for last 50)
+    [candgen] 400/500 queries (0.2s for last 50)
+    [candgen] 450/500 queries (0.2s for last 50)
+[blocking] loading cached index from D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard1of3_200000.pkl
+[blocking] loaded cached index (200000 docs) in 0.5s
+    [candgen] 50/500 queries (0.2s for last 50)
+    [candgen] 100/500 queries (0.2s for last 50)
+    [candgen] 150/500 queries (0.2s for last 50)
+    [candgen] 200/500 queries (0.2s for last 50)
+    [candgen] 250/500 queries (0.2s for last 50)
+    [candgen] 300/500 queries (0.2s for last 50)
+    [candgen] 350/500 queries (0.2s for last 50)
+    [candgen] 400/500 queries (0.2s for last 50)
+    [candgen] 450/500 queries (0.2s for last 50)
+[blocking] loading cached index from D:\Placement Prep\Amazon\code\business_entity_resolution\artifacts\index_cache_shardtest\index_US_shard2of3_200000.pkl
+[blocking] loaded cached index (200000 docs) in 0.5s
+    [candgen] 50/500 queries (0.2s for last 50)
+    [candgen] 100/500 queries (0.2s for last 50)
+    [candgen] 150/500 queries (0.2s for last 50)
+    [candgen] 200/500 queries (0.2s for last 50)
+    [candgen] 250/500 queries (0.2s for last 50)
+    [candgen] 300/500 queries (0.3s for last 50)
+    [candgen] 350/500 queries (0.2s for last 50)
+    [candgen] 400/500 queries (0.2s for last 50)
+    [candgen] 450/500 queries (0.2s for last 50)
+    [infer] 500/500 S1 queries done (elapsed 85.6s total)
+DONE

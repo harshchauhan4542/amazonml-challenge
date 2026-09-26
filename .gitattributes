@@ -1,0 +1,4 @@
+*.tsv -text
+*.parquet binary
+*.npz binary
+code/business_entity_resolution/artifacts/** -text

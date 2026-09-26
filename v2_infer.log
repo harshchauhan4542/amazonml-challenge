@@ -1,0 +1,104 @@
+[    0.8s] building v2 index for India (4717565 records)
+[   19.7s]     keys for 4717565 records: 17s
+[   61.5s]     field name: 59s
+[   75.6s]     field skel: 73s
+[   84.8s]     field addr: 82s
+[  157.9s] [India] 20000/809986 queries, 1542381 pairs
+[  198.7s] [India] 40000/809986 queries, 3095736 pairs
+[  226.3s] [India] 60000/809986 queries, 4641472 pairs
+[  263.4s] [India] 80000/809986 queries, 6183359 pairs
+[  300.5s] [India] 100000/809986 queries, 7737760 pairs
+[  331.1s] [India] 120000/809986 queries, 9301749 pairs
+[  367.5s] [India] 140000/809986 queries, 10846545 pairs
+[  405.7s] [India] 160000/809986 queries, 12376875 pairs
+[  436.3s] [India] 180000/809986 queries, 13916556 pairs
+[  472.1s] [India] 200000/809986 queries, 15458729 pairs
+[  505.9s] [India] 220000/809986 queries, 16992141 pairs
+[  539.3s] [India] 240000/809986 queries, 18541679 pairs
+[  575.2s] [India] 260000/809986 queries, 20113057 pairs
+[  610.9s] [India] 280000/809986 queries, 21680447 pairs
+[  642.4s] [India] 300000/809986 queries, 23230479 pairs
+[  680.9s] [India] 320000/809986 queries, 24772578 pairs
+[  716.4s] [India] 340000/809986 queries, 26329407 pairs
+[  751.8s] [India] 360000/809986 queries, 27872489 pairs
+[  785.9s] [India] 380000/809986 queries, 29416633 pairs
+[  822.3s] [India] 400000/809986 queries, 30976141 pairs
+[  862.3s] [India] 420000/809986 queries, 32516941 pairs
+[  890.8s] [India] 440000/809986 queries, 34053356 pairs
+[  923.2s] [India] 460000/809986 queries, 35581714 pairs
+[  961.3s] [India] 480000/809986 queries, 37129996 pairs
+[  993.7s] [India] 500000/809986 queries, 38663518 pairs
+[ 1028.7s] [India] 520000/809986 queries, 40207914 pairs
+[ 1062.2s] [India] 540000/809986 queries, 41744596 pairs
+[ 1098.7s] [India] 560000/809986 queries, 43299394 pairs
+[ 1128.7s] [India] 580000/809986 queries, 44847805 pairs
+[ 1171.6s] [India] 600000/809986 queries, 46396342 pairs
+[ 1209.0s] [India] 620000/809986 queries, 47946961 pairs
+[ 1250.6s] [India] 640000/809986 queries, 49527621 pairs
+[ 1286.8s] [India] 660000/809986 queries, 51094965 pairs
+[ 1325.4s] [India] 680000/809986 queries, 52652170 pairs
+[ 1367.5s] [India] 700000/809986 queries, 54217260 pairs
+[ 1405.5s] [India] 720000/809986 queries, 55775786 pairs
+[ 1439.8s] [India] 740000/809986 queries, 57316090 pairs
+[ 1469.1s] [India] 760000/809986 queries, 58864982 pairs
+[ 1502.7s] [India] 780000/809986 queries, 60406027 pairs
+[ 1535.1s] [India] 800000/809986 queries, 61953404 pairs
+[ 1547.9s] [India] done (809986 queries)
+[ 1548.0s] building v2 index for France (1434993 records)
+[ 1558.1s]     keys for 1434993 records: 4s
+[ 1572.1s]     field name: 18s
+[ 1578.0s]     field skel: 24s
+[ 1580.5s]     field addr: 27s
+[ 1615.4s] [France] 20000/259452 queries, 64264930 pairs
+[ 1637.9s] [France] 40000/259452 queries, 65834479 pairs
+[ 1661.2s] [France] 60000/259452 queries, 67400025 pairs
+[ 1683.3s] [France] 80000/259452 queries, 68956973 pairs
+[ 1702.3s] [France] 100000/259452 queries, 70513900 pairs
+[ 1721.8s] [France] 120000/259452 queries, 72059779 pairs
+[ 1742.0s] [France] 140000/259452 queries, 73615855 pairs
+[ 1762.7s] [France] 160000/259452 queries, 75185204 pairs
+[ 1782.5s] [France] 180000/259452 queries, 76748073 pairs
+[ 1803.0s] [France] 200000/259452 queries, 78314143 pairs
+[ 1822.3s] [France] 220000/259452 queries, 79874968 pairs
+[ 1841.7s] [France] 240000/259452 queries, 81440190 pairs
+[ 1859.3s] [France] done (259452 queries)
+[ 1859.3s] building v2 index for US (3817031 records)
+[ 1870.2s]     keys for 3817031 records: 9s
+[ 1903.0s]     field name: 42s
+[ 1916.1s]     field skel: 55s
+[ 1921.4s]     field addr: 60s
+[ 1978.9s] [US] 20000/663106 queries, 84427796 pairs
+[ 2006.0s] [US] 40000/663106 queries, 85902090 pairs
+[ 2037.6s] [US] 60000/663106 queries, 87403373 pairs
+[ 2062.1s] [US] 80000/663106 queries, 88898876 pairs
+[ 2093.4s] [US] 100000/663106 queries, 90394545 pairs
+[ 2122.1s] [US] 120000/663106 queries, 91884132 pairs
+[ 2151.0s] [US] 140000/663106 queries, 93372074 pairs
+[ 2180.1s] [US] 160000/663106 queries, 94860909 pairs
+[ 2211.0s] [US] 180000/663106 queries, 96358059 pairs
+[ 2241.5s] [US] 200000/663106 queries, 97844085 pairs
+[ 2271.4s] [US] 220000/663106 queries, 99339229 pairs
+[ 2299.8s] [US] 240000/663106 queries, 100831373 pairs
+[ 2328.4s] [US] 260000/663106 queries, 102313629 pairs
+[ 2357.8s] [US] 280000/663106 queries, 103799419 pairs
+[ 2381.9s] [US] 300000/663106 queries, 105285475 pairs
+[ 2412.3s] [US] 320000/663106 queries, 106764910 pairs
+[ 2445.2s] [US] 340000/663106 queries, 108249101 pairs
+[ 2474.1s] [US] 360000/663106 queries, 109736354 pairs
+[ 2502.6s] [US] 380000/663106 queries, 111230719 pairs
+[ 2530.1s] [US] 400000/663106 queries, 112710115 pairs
+[ 2559.4s] [US] 420000/663106 queries, 114201225 pairs
+[ 2591.2s] [US] 440000/663106 queries, 115694556 pairs
+[ 2625.1s] [US] 460000/663106 queries, 117191600 pairs
+[ 2655.7s] [US] 480000/663106 queries, 118674370 pairs
+[ 2681.8s] [US] 500000/663106 queries, 120165246 pairs
+[ 2712.3s] [US] 520000/663106 queries, 121656718 pairs
+[ 2741.9s] [US] 540000/663106 queries, 123134031 pairs
+[ 2771.5s] [US] 560000/663106 queries, 124619030 pairs
+[ 2802.1s] [US] 580000/663106 queries, 126107444 pairs
+[ 2831.9s] [US] 600000/663106 queries, 127599567 pairs
+[ 2862.5s] [US] 620000/663106 queries, 129106703 pairs
+[ 2891.3s] [US] 640000/663106 queries, 130593713 pairs
+[ 2916.1s] [US] 660000/663106 queries, 132082932 pairs
+[ 2918.0s] [US] done (663106 queries)
+[ 2919.6s] COMPLETE: 1732544 S1 entities, 132316697 pairs -> ..\..\output_v2

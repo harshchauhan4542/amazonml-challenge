@@ -1,0 +1,16 @@
+{
+  "n_pairs_sampled": 150000,
+  "exact_raw_name_match_pct": 10.829,
+  "exact_normalized_name_match_pct": 36.793,
+  "mean_name_token_jaccard": 0.6408,
+  "name_token_jaccard_zero_pct": 14.643,
+  "mean_name_char3gram_jaccard": 0.6848,
+  "name_char3gram_jaccard_zero_pct": 8.815,
+  "both_name_signals_zero_overlap_pct": 8.581,
+  "mean_addr_token_jaccard": 0.5953,
+  "mean_addr_char3gram_jaccard": 0.6081,
+  "country_match_pct": 100.0,
+  "name_first_token_match_pct": 74.76,
+  "name_prefix4_match_pct": 78.48,
+  "shared_address_digit_token_pct": 79.626
+}

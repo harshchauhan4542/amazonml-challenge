@@ -1,0 +1,78 @@
+[infer] using threshold=0.955
+[infer] processing countries: ['US', 'France', 'India']
+[infer] country='US': 663106 S1 queries against 3817031 S2/S3 records in 2 shard(s)
+    [index] normalize names+addresses: 20.7s
+    [index] build exact-name index: 1.7s
+    [index] fit TF-IDF vocab on 200000 sample: 7.5s
+    [index]   transform chunk 200000/1908515
+    [index]   transform chunk 400000/1908515
+    [index]   transform chunk 600000/1908515
+    [index]   transform chunk 800000/1908515
+    [index]   transform chunk 1000000/1908515
+    [index]   transform chunk 1200000/1908515
+    [index]   transform chunk 1400000/1908515
+    [index]   transform chunk 1600000/1908515
+    [index]   transform chunk 1800000/1908515
+    [index]   transform chunk 1908515/1908515
+    [index] transform 1908515 docs -> 73190417 nnz: 67.0s
+    [index] build n-gram inverted index (posting lists); 97990/102898 cols probeable: 2.3s
+    [index] build digit-token index: 4.7s
+[blocking] cached index to artifacts\index_cache_test\index_US_shard0of2_1908515.pkl in 13.4s
+    [index] normalize names+addresses: 21.1s
+    [index] build exact-name index: 1.7s
+    [index] fit TF-IDF vocab on 200000 sample: 7.5s
+    [index]   transform chunk 200000/1908516
+    [index]   transform chunk 400000/1908516
+    [index]   transform chunk 600000/1908516
+    [index]   transform chunk 800000/1908516
+    [index]   transform chunk 1000000/1908516
+    [index]   transform chunk 1200000/1908516
+    [index]   transform chunk 1400000/1908516
+    [index]   transform chunk 1600000/1908516
+    [index]   transform chunk 1800000/1908516
+    [index]   transform chunk 1908516/1908516
+    [index] transform 1908516 docs -> 74662510 nnz: 68.4s
+    [index] build n-gram inverted index (posting lists); 99829/104854 cols probeable: 2.4s
+    [index] build digit-token index: 4.9s
+[blocking] cached index to artifacts\index_cache_test\index_US_shard1of2_1908516.pkl in 12.3s
+[blocking] loading cached index from artifacts\index_cache_test\index_US_shard0of2_1908515.pkl
+[blocking] loaded cached index (1908515 docs) in 3.4s
+    [candgen] 10000/100000 queries (36.1s for last 10000)
+    [candgen] 20000/100000 queries (34.8s for last 10000)
+    [candgen] 30000/100000 queries (34.7s for last 10000)
+    [candgen] 40000/100000 queries (34.6s for last 10000)
+    [candgen] 50000/100000 queries (34.8s for last 10000)
+    [candgen] 60000/100000 queries (34.7s for last 10000)
+    [candgen] 70000/100000 queries (34.9s for last 10000)
+    [candgen] 80000/100000 queries (34.8s for last 10000)
+    [candgen] 90000/100000 queries (34.9s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_US_shard1of2_1908516.pkl
+[blocking] loaded cached index (1908516 docs) in 3.4s
+    [candgen] 10000/100000 queries (36.4s for last 10000)
+    [candgen] 20000/100000 queries (35.5s for last 10000)
+    [candgen] 30000/100000 queries (35.2s for last 10000)
+    [candgen] 40000/100000 queries (35.0s for last 10000)
+    [candgen] 50000/100000 queries (35.1s for last 10000)
+    [candgen] 60000/100000 queries (35.3s for last 10000)
+    [candgen] 70000/100000 queries (35.2s for last 10000)
+    [candgen] 80000/100000 queries (35.2s for last 10000)
+    [candgen] 90000/100000 queries (34.8s for last 10000)
+    [infer] 100000/663106 S1 queries done (elapsed 1140.4s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_US_shard0of2_1908515.pkl
+[blocking] loaded cached index (1908515 docs) in 3.3s
+    [candgen] 10000/100000 queries (35.9s for last 10000)
+    [candgen] 20000/100000 queries (34.3s for last 10000)
+    [candgen] 30000/100000 queries (34.5s for last 10000)
+    [candgen] 40000/100000 queries (34.6s for last 10000)
+    [candgen] 50000/100000 queries (34.3s for last 10000)
+    [candgen] 60000/100000 queries (34.1s for last 10000)
+    [candgen] 70000/100000 queries (34.6s for last 10000)
+    [candgen] 80000/100000 queries (34.8s for last 10000)
+    [candgen] 90000/100000 queries (34.9s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_US_shard1of2_1908516.pkl
+[blocking] loaded cached index (1908516 docs) in 3.5s
+    [candgen] 10000/100000 queries (35.9s for last 10000)
+    [candgen] 20000/100000 queries (34.7s for last 10000)
+    [candgen] 30000/100000 queries (35.6s for last 10000)
+    [candgen] 40000/100000 queries (38.1s for last 10000)
+    [candgen] 50000/100000 queries (36.3s for last 10000)

@@ -1,0 +1,87 @@
+[traindata] 40000 val + 40000 train_pool = 80000 S1 entities
+[traindata] building index for country='India': 4133346 records
+    [index] normalize names+addresses: 75.0s
+    [index] build exact-name index: 5.9s
+    [index] fit TF-IDF vocab on 200000 sample: 6.1s
+    [index]   transform chunk 200000/4133346
+    [index]   transform chunk 400000/4133346
+    [index]   transform chunk 600000/4133346
+    [index]   transform chunk 800000/4133346
+    [index]   transform chunk 1000000/4133346
+    [index]   transform chunk 1200000/4133346
+    [index]   transform chunk 1400000/4133346
+    [index]   transform chunk 1600000/4133346
+    [index]   transform chunk 1800000/4133346
+    [index]   transform chunk 2000000/4133346
+    [index]   transform chunk 2200000/4133346
+    [index]   transform chunk 2400000/4133346
+    [index]   transform chunk 2600000/4133346
+    [index]   transform chunk 2800000/4133346
+    [index]   transform chunk 3000000/4133346
+    [index]   transform chunk 3200000/4133346
+    [index]   transform chunk 3400000/4133346
+    [index]   transform chunk 3600000/4133346
+    [index]   transform chunk 3800000/4133346
+    [index]   transform chunk 4000000/4133346
+    [index]   transform chunk 4133346/4133346
+    [index] transform 4133346 docs -> 120134024 nnz: 119.6s
+    [index] build n-gram inverted index (posting lists); 89431/94806 cols probeable: 3.7s
+    [index] build digit-token index: 13.4s
+    [candgen] 3201/32018 queries (14.8s for last 3201)
+    [candgen] 6402/32018 queries (14.9s for last 3201)
+    [candgen] 9603/32018 queries (14.7s for last 3201)
+    [candgen] 12804/32018 queries (14.8s for last 3201)
+    [candgen] 16005/32018 queries (15.0s for last 3201)
+    [candgen] 19206/32018 queries (15.0s for last 3201)
+    [candgen] 22407/32018 queries (15.2s for last 3201)
+    [candgen] 25608/32018 queries (14.8s for last 3201)
+    [candgen] 28809/32018 queries (14.8s for last 3201)
+    [candgen] 32010/32018 queries (14.6s for last 3201)
+[traindata] country='India': 32018 S1 queries -> candidates built
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0000.parquet (total so far: 150000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0001.parquet (total so far: 300000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0002.parquet (total so far: 450000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0003.parquet (total so far: 600000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0004.parquet (total so far: 750000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0005.parquet (total so far: 900000)
+[traindata] flushed 150000 rows -> artifacts\training_data\pairs\part_0006.parquet (total so far: 1050000)
+[traindata] country='India': candidate-level positive recall = 64421/110767 (58.2%)
+[traindata] country='India' done, running total rows = 1168775 (elapsed 602.5s)
+[traindata] building index for country='US': 6186873 records
+    [index] normalize names+addresses: 65.8s
+    [index] build exact-name index: 7.8s
+    [index] fit TF-IDF vocab on 200000 sample: 7.3s
+    [index]   transform chunk 200000/6186873
+    [index]   transform chunk 400000/6186873
+    [index]   transform chunk 600000/6186873
+    [index]   transform chunk 800000/6186873
+    [index]   transform chunk 1000000/6186873
+    [index]   transform chunk 1200000/6186873
+    [index]   transform chunk 1400000/6186873
+    [index]   transform chunk 1600000/6186873
+    [index]   transform chunk 1800000/6186873
+    [index]   transform chunk 2000000/6186873
+    [index]   transform chunk 2200000/6186873
+    [index]   transform chunk 2400000/6186873
+    [index]   transform chunk 2600000/6186873
+    [index]   transform chunk 2800000/6186873
+    [index]   transform chunk 3000000/6186873
+    [index]   transform chunk 3200000/6186873
+    [index]   transform chunk 3400000/6186873
+    [index]   transform chunk 3600000/6186873
+    [index]   transform chunk 3800000/6186873
+    [index]   transform chunk 4000000/6186873
+    [index]   transform chunk 4200000/6186873
+    [index]   transform chunk 4400000/6186873
+    [index]   transform chunk 4600000/6186873
+    [index]   transform chunk 4800000/6186873
+    [index]   transform chunk 5000000/6186873
+    [index]   transform chunk 5200000/6186873
+    [index]   transform chunk 5400000/6186873
+    [index]   transform chunk 5600000/6186873
+    [index]   transform chunk 5800000/6186873
+    [index]   transform chunk 6000000/6186873
+    [index]   transform chunk 6186873/6186873
+    [index] transform 6186873 docs -> 239358764 nnz: 221.4s
+    [index] build n-gram inverted index (posting lists); 96685/107254 cols probeable: 9.8s
+    [index] build digit-token index: 17.7s

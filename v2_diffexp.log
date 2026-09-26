@@ -1,0 +1,4 @@
+[138s] stage-1 +diff (holdout): 0.9579 (0.7000000000000002, 0.0, 0.7000000000000002)   [was 0.9304 without diff]
+[138s] top: comb=0.660, rank=0.073, comb_seed=0.060, num_unrel_c=0.041, num_unrel_q=0.015, num_only_c=0.014, decoy_only_c=0.014, addr_len_ratio=0.013, addr_tok_jac=0.012, tok_only_c=0.007, num_only_q=0.005, legal_conflict=0.005, other_only_c=0.005, sim_addr=0.004, addr_g24_jac=0.004, skel_g24_jac=0.004, addr_one_empty=0.004, num_shared=0.004, name_tok_jac=0.003, legal_c=0.003
+[568s] stage-1 OOF done
+[864s] stage-2 +diff+group+context (holdout): 0.9607 (0.5500000000000002, 0.8, 0.5500000000000002)   [was 0.9391]

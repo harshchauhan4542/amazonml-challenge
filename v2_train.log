@@ -1,0 +1,4 @@
+[     3s] train (3827406, 48) pos 0.0434 entities 50000 | val (1531124, 48) entities 20000 | features 48
+[     3s] blocking ceiling (perfect classifier) CV-train 0.9856  holdout 0.9852
+[   858s] lgb            5-fold CV macro F0.5 0.9310 (t=0.55, alpha=0.7) iters 1458 pair-err 0.0046
+[  2058s] lgb_weighted   5-fold CV macro F0.5 0.9302 (t=0.92, alpha=0.0) iters 1999 pair-err 0.0061

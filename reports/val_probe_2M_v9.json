@@ -1,0 +1,17 @@
+{
+  "tag": "val_probe_2M_v9",
+  "n_s1_queries": 3000,
+  "n_s1_with_true_matches": 2845,
+  "edge_recall": 0.2555,
+  "entity_full_recall_pct": 2.636,
+  "avg_candidates_per_entity": 26.2,
+  "median_candidates_per_entity": 30.0,
+  "p95_candidates_per_entity": 30.0,
+  "max_candidates_per_entity": 30,
+  "channel_a_hit_rate_pct": 70.7,
+  "channel_b_hit_rate_pct": 93.2,
+  "channel_c_hit_rate_pct": 71.5,
+  "avg_candidates_before_cap": 977.94,
+  "generation_time_sec": 253.8,
+  "generation_time_per_1k_s1": 84.58
+}

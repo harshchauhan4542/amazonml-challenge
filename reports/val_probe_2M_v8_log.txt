@@ -1,0 +1,21 @@
+[eval] s1=3000 s23=4000000 (load took 1.6s)
+[blocking] building index for country='US': 2000000 records
+    [index] normalize names+addresses: 21.5s
+    [index] build exact-name index: 1.8s
+    [index] fit TF-IDF vocab on 200000 sample: 7.3s
+    [index]   transform chunk 200000/2000000
+    [index]   transform chunk 400000/2000000
+    [index]   transform chunk 600000/2000000
+    [index]   transform chunk 800000/2000000
+    [index]   transform chunk 1000000/2000000
+    [index]   transform chunk 1200000/2000000
+    [index]   transform chunk 1400000/2000000
+    [index]   transform chunk 1600000/2000000
+    [index]   transform chunk 1800000/2000000
+    [index]   transform chunk 2000000/2000000
+    [index] transform 2000000 docs -> 76593307 nnz: 71.9s
+    [index] build n-gram inverted index (posting lists): 2.6s
+    [index] build digit-token index: 5.0s
+    [candgen] 178/1784 queries (4.5s for last 178)
+    [candgen] 356/1784 queries (5.3s for last 178)
+    [candgen] 534/1784 queries (4.8s for last 178)

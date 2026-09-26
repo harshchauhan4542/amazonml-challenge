@@ -1,0 +1,35 @@
+[traindata] 40000 val + 249999 train_pool = 289999 S1 entities
+[traindata] building index for country='India': 4133346 records
+    [index] normalize names+addresses: 75.3s
+    [index] build exact-name index: 6.3s
+    [index] fit TF-IDF vocab on 200000 sample: 6.2s
+    [index]   transform chunk 200000/4133346
+    [index]   transform chunk 400000/4133346
+    [index]   transform chunk 600000/4133346
+    [index]   transform chunk 800000/4133346
+    [index]   transform chunk 1000000/4133346
+    [index]   transform chunk 1200000/4133346
+    [index]   transform chunk 1400000/4133346
+    [index]   transform chunk 1600000/4133346
+    [index]   transform chunk 1800000/4133346
+    [index]   transform chunk 2000000/4133346
+    [index]   transform chunk 2200000/4133346
+    [index]   transform chunk 2400000/4133346
+    [index]   transform chunk 2600000/4133346
+    [index]   transform chunk 2800000/4133346
+    [index]   transform chunk 3000000/4133346
+    [index]   transform chunk 3200000/4133346
+    [index]   transform chunk 3400000/4133346
+    [index]   transform chunk 3600000/4133346
+    [index]   transform chunk 3800000/4133346
+    [index]   transform chunk 4000000/4133346
+    [index]   transform chunk 4133346/4133346
+    [index] transform 4133346 docs -> 120134024 nnz: 124.3s
+    [index] build n-gram inverted index (posting lists); 89431/94806 cols probeable: 3.7s
+    [index] build digit-token index: 13.7s
+    [candgen] 11606/116061 queries (53.3s for last 11606)
+    [candgen] 23212/116061 queries (53.5s for last 11606)
+    [candgen] 34818/116061 queries (54.1s for last 11606)
+    [candgen] 46424/116061 queries (52.9s for last 11606)
+    [candgen] 58030/116061 queries (53.6s for last 11606)
+    [candgen] 69636/116061 queries (54.0s for last 11606)

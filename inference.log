@@ -1,0 +1,122 @@
+[infer] using threshold=0.955
+[infer] processing countries: ['India', 'France', 'US']
+[infer] country='India': 809986 S1 queries against 4717565 S2/S3 records in 2 shard(s)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 6.3s
+    [candgen] 10000/100000 queries (19.6s for last 10000)
+    [candgen] 20000/100000 queries (18.7s for last 10000)
+    [candgen] 30000/100000 queries (18.5s for last 10000)
+    [candgen] 40000/100000 queries (18.9s for last 10000)
+    [candgen] 50000/100000 queries (19.3s for last 10000)
+    [candgen] 60000/100000 queries (20.1s for last 10000)
+    [candgen] 70000/100000 queries (20.7s for last 10000)
+    [candgen] 80000/100000 queries (18.6s for last 10000)
+    [candgen] 90000/100000 queries (19.3s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard1of2_2358783.pkl
+[blocking] loaded cached index (2358783 docs) in 4.5s
+    [candgen] 10000/100000 queries (40.7s for last 10000)
+    [candgen] 20000/100000 queries (38.5s for last 10000)
+    [candgen] 30000/100000 queries (34.6s for last 10000)
+    [candgen] 40000/100000 queries (35.6s for last 10000)
+    [candgen] 50000/100000 queries (34.1s for last 10000)
+    [candgen] 60000/100000 queries (34.9s for last 10000)
+    [candgen] 70000/100000 queries (34.9s for last 10000)
+    [candgen] 80000/100000 queries (34.2s for last 10000)
+    [candgen] 90000/100000 queries (34.2s for last 10000)
+    [infer] 100000/809986 S1 queries done (elapsed 758.2s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 5.1s
+    [candgen] 10000/100000 queries (27.6s for last 10000)
+    [candgen] 20000/100000 queries (37.7s for last 10000)
+    [candgen] 30000/100000 queries (29.0s for last 10000)
+    [candgen] 40000/100000 queries (28.8s for last 10000)
+    [candgen] 50000/100000 queries (69.1s for last 10000)
+    [candgen] 60000/100000 queries (28.3s for last 10000)
+    [candgen] 70000/100000 queries (28.2s for last 10000)
+    [candgen] 80000/100000 queries (27.9s for last 10000)
+    [candgen] 90000/100000 queries (28.0s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard1of2_2358783.pkl
+[blocking] loaded cached index (2358783 docs) in 4.6s
+    [candgen] 10000/100000 queries (35.5s for last 10000)
+    [candgen] 20000/100000 queries (34.5s for last 10000)
+    [candgen] 30000/100000 queries (35.2s for last 10000)
+    [candgen] 40000/100000 queries (35.3s for last 10000)
+    [candgen] 50000/100000 queries (36.0s for last 10000)
+    [candgen] 60000/100000 queries (37.9s for last 10000)
+    [candgen] 70000/100000 queries (36.8s for last 10000)
+    [candgen] 80000/100000 queries (36.0s for last 10000)
+    [candgen] 90000/100000 queries (35.6s for last 10000)
+    [infer] 200000/809986 S1 queries done (elapsed 1662.9s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 5.5s
+    [candgen] 10000/100000 queries (29.5s for last 10000)
+    [candgen] 20000/100000 queries (29.1s for last 10000)
+    [candgen] 30000/100000 queries (28.3s for last 10000)
+    [candgen] 40000/100000 queries (28.2s for last 10000)
+    [candgen] 50000/100000 queries (28.4s for last 10000)
+    [candgen] 60000/100000 queries (28.8s for last 10000)
+    [candgen] 70000/100000 queries (28.3s for last 10000)
+    [candgen] 80000/100000 queries (28.6s for last 10000)
+    [candgen] 90000/100000 queries (28.3s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard1of2_2358783.pkl
+[blocking] loaded cached index (2358783 docs) in 4.7s
+    [candgen] 10000/100000 queries (37.2s for last 10000)
+    [candgen] 20000/100000 queries (36.2s for last 10000)
+    [candgen] 30000/100000 queries (35.6s for last 10000)
+    [candgen] 40000/100000 queries (35.7s for last 10000)
+    [candgen] 50000/100000 queries (36.2s for last 10000)
+    [candgen] 60000/100000 queries (35.8s for last 10000)
+    [candgen] 70000/100000 queries (35.8s for last 10000)
+    [candgen] 80000/100000 queries (36.5s for last 10000)
+    [candgen] 90000/100000 queries (36.9s for last 10000)
+    [infer] 300000/809986 S1 queries done (elapsed 2518.3s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 4.9s
+    [candgen] 10000/100000 queries (28.1s for last 10000)
+    [candgen] 20000/100000 queries (28.1s for last 10000)
+    [candgen] 30000/100000 queries (29.5s for last 10000)
+    [candgen] 40000/100000 queries (28.0s for last 10000)
+    [candgen] 50000/100000 queries (27.7s for last 10000)
+    [candgen] 60000/100000 queries (27.9s for last 10000)
+    [candgen] 70000/100000 queries (29.0s for last 10000)
+    [candgen] 80000/100000 queries (28.4s for last 10000)
+    [candgen] 90000/100000 queries (29.1s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard1of2_2358783.pkl
+[blocking] loaded cached index (2358783 docs) in 4.8s
+    [candgen] 10000/100000 queries (43.2s for last 10000)
+    [candgen] 20000/100000 queries (23.9s for last 10000)
+    [candgen] 30000/100000 queries (24.8s for last 10000)
+    [candgen] 40000/100000 queries (24.3s for last 10000)
+    [candgen] 50000/100000 queries (23.9s for last 10000)
+    [candgen] 60000/100000 queries (23.5s for last 10000)
+    [candgen] 70000/100000 queries (23.0s for last 10000)
+    [candgen] 80000/100000 queries (23.3s for last 10000)
+    [candgen] 90000/100000 queries (23.6s for last 10000)
+    [infer] 400000/809986 S1 queries done (elapsed 3227.2s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 3.2s
+    [candgen] 10000/100000 queries (18.3s for last 10000)
+    [candgen] 20000/100000 queries (18.6s for last 10000)
+    [candgen] 30000/100000 queries (17.9s for last 10000)
+    [candgen] 40000/100000 queries (18.2s for last 10000)
+    [candgen] 50000/100000 queries (18.0s for last 10000)
+    [candgen] 60000/100000 queries (17.9s for last 10000)
+    [candgen] 70000/100000 queries (18.3s for last 10000)
+    [candgen] 80000/100000 queries (18.4s for last 10000)
+    [candgen] 90000/100000 queries (18.1s for last 10000)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard1of2_2358783.pkl
+[blocking] loaded cached index (2358783 docs) in 3.1s
+    [candgen] 10000/100000 queries (23.0s for last 10000)
+    [candgen] 20000/100000 queries (23.1s for last 10000)
+    [candgen] 30000/100000 queries (23.0s for last 10000)
+    [candgen] 40000/100000 queries (23.5s for last 10000)
+    [candgen] 50000/100000 queries (22.9s for last 10000)
+    [candgen] 60000/100000 queries (23.6s for last 10000)
+    [candgen] 70000/100000 queries (24.1s for last 10000)
+    [candgen] 80000/100000 queries (26.3s for last 10000)
+    [candgen] 90000/100000 queries (24.1s for last 10000)
+    [infer] 500000/809986 S1 queries done (elapsed 3800.4s total)
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 3.4s
+    [candgen] 10000/100000 queries (18.7s for last 10000)
+exit 127

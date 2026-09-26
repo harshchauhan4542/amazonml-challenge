@@ -1,0 +1,43 @@
+[infer] using threshold=0.955
+[infer] processing countries: ['India', 'US', 'France']
+[infer] country='India': 809986 S1 queries against 4717565 S2/S3 records in 2 shard(s)
+    [index] normalize names+addresses: 47.6s
+    [index] build exact-name index: 2.1s
+    [index] fit TF-IDF vocab on 200000 sample: 6.1s
+    [index]   transform chunk 200000/2358782
+    [index]   transform chunk 400000/2358782
+    [index]   transform chunk 600000/2358782
+    [index]   transform chunk 800000/2358782
+    [index]   transform chunk 1000000/2358782
+    [index]   transform chunk 1200000/2358782
+    [index]   transform chunk 1400000/2358782
+    [index]   transform chunk 1600000/2358782
+    [index]   transform chunk 1800000/2358782
+    [index]   transform chunk 2000000/2358782
+    [index]   transform chunk 2200000/2358782
+    [index]   transform chunk 2358782/2358782
+    [index] transform 2358782 docs -> 67683669 nnz: 68.6s
+    [index] build n-gram inverted index (posting lists); 84420/88241 cols probeable: 2.0s
+    [index] build digit-token index: 8.1s
+[blocking] cached index to artifacts\index_cache_test\index_India_shard0of2_2358782.pkl in 13.3s
+    [index] normalize names+addresses: 40.6s
+    [index] build exact-name index: 2.0s
+    [index] fit TF-IDF vocab on 200000 sample: 6.3s
+    [index]   transform chunk 200000/2358783
+    [index]   transform chunk 400000/2358783
+    [index]   transform chunk 600000/2358783
+    [index]   transform chunk 800000/2358783
+    [index]   transform chunk 1000000/2358783
+    [index]   transform chunk 1200000/2358783
+    [index]   transform chunk 1400000/2358783
+    [index]   transform chunk 1600000/2358783
+    [index]   transform chunk 1800000/2358783
+    [index]   transform chunk 2000000/2358783
+    [index]   transform chunk 2200000/2358783
+    [index]   transform chunk 2358783/2358783
+    [index] transform 2358783 docs -> 71215970 nnz: 70.5s
+    [index] build n-gram inverted index (posting lists); 89741/93575 cols probeable: 2.1s
+    [index] build digit-token index: 7.5s
+[blocking] cached index to artifacts\index_cache_test\index_India_shard1of2_2358783.pkl in 14.2s
+[blocking] loading cached index from artifacts\index_cache_test\index_India_shard0of2_2358782.pkl
+[blocking] loaded cached index (2358782 docs) in 4.8s

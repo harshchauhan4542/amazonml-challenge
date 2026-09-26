@@ -1,0 +1,14 @@
+[eval] s1=3000 s23=4000000 (load took 1.6s)
+[blocking] building index for country='India': 2000000 records
+    [index] normalize names+addresses: 47.2s
+    [index] build exact-name index: 2.0s
+    [index] fit TF-IDF vocab on 200000 sample: 8.1s
+    [index] transform 2000000 docs -> 90771507 nnz: 72.2s
+    [index] build digit-token index: 7.0s
+[blocking] building index for country='US': 2000000 records
+    [index] normalize names+addresses: 22.6s
+    [index] build exact-name index: 2.0s
+    [index] fit TF-IDF vocab on 200000 sample: 7.6s
+    [index] transform 2000000 docs -> 108715261 nnz: 98.7s
+    [index] build digit-token index: 11.1s
+[eval] index build took 282.3s

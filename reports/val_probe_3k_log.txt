@@ -1,0 +1,2 @@
+[eval] s1=3000 s23=10320219 (load took 1.2s)
+[blocking] building index for country='US': 6186873 records
